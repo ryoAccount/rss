@@ -12,6 +12,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=398723",
+          "author": "Daniel Schwarz",
+          "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. \nStrings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-text-overflow-strings/",
+          "publishedOn": "2026-12-04T14:58:11.000Z",
+          "wordCount": 2621,
+          "title": "Strings in text-overflow: A Win for Truncated Text!",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
+        },
+        {
           "id": "https://css-tricks.com/?page_id=394943",
           "author": "Gabriel Shoyombo",
           "description": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes.\ntranslate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -205,16 +215,6 @@
           "wordCount": 2007,
           "title": "RSS Club: CSS-Tricks Redesign Preview",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/screenshot.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=396817",
-          "author": "Stu Robson",
-          "description": "Stu created tidy-typography.css: a style reset for taming typography with modern CSS features for everything from fluid typography and vertical rhythm, to hyphens and variable fonts.\nTaming Typography: Building a Modern CSS Reset originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/taming-typography-modern-css-reset/",
-          "publishedOn": "2026-11-05T14:55:31.000Z",
-          "wordCount": 4617,
-          "title": "Taming Typography: Building a Modern CSS Reset",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/02/text-wrap.png"
         }
       ]
     },
@@ -312,21 +312,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
-          "author": "hello@smashingmagazine.com (Eric Bailey)",
-          "description": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on his work improving these interfaces, Eric Bailey shares practical ways to make chat-based experiences on the web more accessible and usable for people who rely on assistive technology.",
-          "link": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
-          "publishedOn": "2026-11-05T13:00:00.000Z",
-          "wordCount": 6875,
-          "title": "Making Immersive LLM Chat Experiences More Accessible",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg"
         }
       ]
     },
@@ -335,6 +320,26 @@
       "feedUrl": "https://www.freecodecamp.org/news/rss/",
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
+        {
+          "id": "6b12e984073299abb7ab6515",
+          "author": "Shubham Katara",
+          "description": "In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs. You'll use t",
+          "link": "https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/",
+          "publishedOn": "2026-12-04T16:25:40.000Z",
+          "wordCount": 8783,
+          "title": "How to Build an LLM Traffic-Aware AI Inference Platform on Kubernetes with Prefix-Cache Aware Routing and Openrouter Fallback",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/c0c0a68a-01a5-4372-b4ec-53627ea844dd.png"
+        },
+        {
+          "id": "6b12e0ed768a9caa64ccefe1",
+          "author": "Beau Carnes",
+          "description": "Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA Swarm workflow",
+          "link": "https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/",
+          "publishedOn": "2026-12-04T15:49:01.000Z",
+          "wordCount": 1640,
+          "title": "Build iOS & Android Apps with Claude Code, Expo, and Parallel AI Agents",
+          "imageUrl": "https://i.ytimg.com/vi/DGDjlGCrHB0/maxresdefault.jpg"
+        },
         {
           "id": "6b120e2e36eb2314b84420d5",
           "author": "Reetain Raina",
@@ -682,6 +687,106 @@
       "feedUrl": "https://techfeed.io/feeds/categories/all",
       "siteUrl": "http://techfeed.io/categories/all",
       "articles": [
+        {
+          "id": "https://techfeed.io/entries/6b1346af01fd2761cd8a3106?from=rss",
+          "author": null,
+          "description": "12月3日、Analytics India Magazineが「India's Physical AI Data Boom Has a Dirty Secret」と題した記事を公開した。工場労働者が受け取る報酬はデータに支払われた総額より少なく、収益の大半は中間業者が抜く。しかも労働者は雇用主からの指示を事実上断れない立場に置かれている——インドで急拡大するフィジカルAI向けデータ収集ビジネスが抱える、同意・プライバシー・労働搾取の問題の核心がここにある。",
+          "link": "https://techfeed.io/entries/6b1346af01fd2761cd8a3106?from=rss",
+          "publishedOn": "2026-12-04T23:03:11.353Z",
+          "wordCount": 7956,
+          "title": "インドのロボット訓練データ収集ビジネスの裏側 — 中間業者が収益の大半を搾取し、労働者は断れない権力構造の下で録画される",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1796425390/entries/ja3vvpwfzmrpfldle8n1.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b1346a501fd2761cd8a3103?from=rss",
+          "author": null,
+          "description": "12月1日、Kirupaが「Give Your AI Agent Hard Problems: A Site Speed Case Study」と題した記事を公開した。AIコーディングエージェントにサイトの速度改善という「正解のない問題」を与え、実際にkirupa.comを高速化した一部始終を詳しく紹介した内容だ。",
+          "link": "https://techfeed.io/entries/6b1346a501fd2761cd8a3103?from=rss",
+          "publishedOn": "2026-12-04T23:03:00.999Z",
+          "wordCount": 7990,
+          "title": "AIエージェントに「サイトを速くして」と丸投げしたら、読み込み時間が2倍以上速くなった話 — 計測・提案はAIに、判断は人間に",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1796425380/entries/eokbyijyp6p1hm7jrdvx.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b13469701fd2761cd8a30fb?from=rss",
+          "author": null,
+          "description": "12月2日、xAIが「Introducing Grok Bot connectors for small businesses」と題した記事を公開した。中小企業向けにGrok Botが会計・販売・EC・マーケティングツールと直接連携するコネクタ群を提供開始したことを発表している。Grok Botは、xAI（イーロン・マスク率いるAIスタートアップ）が提供するAIエージェントサービスだ。単なるチャットボットではなく、外部ツールと連携して自律的にタスクを処理する「エージェント型AI」として設計されており、今回の発表はその実用性を中小企業向けに大きく拡張するものとなる。",
+          "link": "https://techfeed.io/entries/6b13469701fd2761cd8a30fb?from=rss",
+          "publishedOn": "2026-12-04T23:02:47.346Z",
+          "wordCount": 7971,
+          "title": "Grok BotがQuickBooksやShopifyと直接連携 — 4人チームが損益計算書の自動生成やA/Bテスト型セールスを実現",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1796425366/entries/sd7uxffd9psuwngyfden.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b13468b01fd2761cd8a30f5?from=rss",
+          "author": null,
+          "description": "12月4日、Digital Trendsが「Neurotechnology startup Sabi launches BrainLLM, an AI model that turns brain signals into information for AI systems」と題した記事を公開した。ニューロテックスタートアップのSabiが、脳波（EEG）信号をAIが解釈できる情報に変換するモデル「BrainLLM」をリリースした。スキー動画の視聴中に取得した10秒間のEEGから「スキー」という活動を96%の信頼度で識別する一方、「主な被写体がスノーボーダーか」という判定は**59%**にとどまるなど、現段階での精度には明確な幅がある。自由に思考を読み取るシステムではなく、「制御されたEEG記録から知覚の一側面を解読する」段階にある技術だが、テキストプロンプトを不要にしてAIと人間のギャップを縮めるという構想は注目に値する。",
+          "link": "https://techfeed.io/entries/6b13468b01fd2761cd8a30f5?from=rss",
+          "publishedOn": "2026-12-04T23:02:35.635Z",
+          "wordCount": 7968,
+          "title": "脳波をLLMへの入力に変換する「BrainLLM」登場 — スキー動画を96%の精度で識別、思考でAIを操作する未来を目指す",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1796425354/entries/am9fcztoucoyyuvea9hn.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b13467f01fd2761cd8a30ef?from=rss",
+          "author": null,
+          "description": "12月3日、Digital Trendsが「Gemini 4 Live is learning to describe the world to blind users before they ask」と題した記事を公開した。この記事では、Googleの最新音声モデル（元記事は「Gemini 4 Live」と表記しているが、Gemini 2.5世代相当の可能性もあり、バージョン表記は元記事に準拠する）が視覚障害者向けに映像の変化を能動的に説明する「プロアクティブビデオ」機能を搭載したことについて詳しく紹介されている。",
+          "link": "https://techfeed.io/entries/6b13467f01fd2761cd8a30ef?from=rss",
+          "publishedOn": "2026-12-04T23:02:22.997Z",
+          "wordCount": 7981,
+          "title": "Gemini 2.5 Flash Live（Gemini Live最新版）が「聞かれる前に変化を伝える」機能を搭載 — 視覚障害者の「何を聞けばいいかわからない」問題にAIが挑む",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1796425342/entries/wufcavkvxy2e3wqqv44r.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b13467201fd2761cd8a30ec?from=rss",
+          "author": null,
+          "description": "12月3日、Omar Sohailが「Amazon's HBM-Less Approach With Trainium3SR Grants It A 41PB/s Bandwidth Boost, But Fitting Full Frontier AI Models Requires Costly Multi-Chip Clusters」と題した記事を公開した。AmazonのAI推論チップ「Trainium3SR」が、HBM（高帯域幅メモリ）を一切使わずに41PB/sという桁違いのメモリ帯域幅を達成した――NVIDIAのH100がHBM3で約3.35TB/s、Blackwell世代のB200でも約8TB/sであることを踏まえると、その数字の異常さがわかる。では、なぜAmazonは今あえてHBMを捨てたのか。そしてその代償は何か。",
+          "link": "https://techfeed.io/entries/6b13467201fd2761cd8a30ec?from=rss",
+          "publishedOn": "2026-12-04T23:02:10.108Z",
+          "wordCount": 8004,
+          "title": "HBMなしで41PB/s――AmazonのTrainium3SRが示す「SRAMオンダイ」推論チップの可能性と限界",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1796425329/entries/ls0eekpc0gppwkybcqcg.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b13466601fd2761cd8a30e9?from=rss",
+          "author": null,
+          "description": "12月5日、OpenAIが「Expanding AI access for California's public servants」と題した記事を公開した。政府機関がAIツールを導入する際、最大の壁となるのはセキュリティ要件や調達規則の複雑さではなく、しばしば「コスト構造そのもの」である。今回OpenAIがカリフォルニア州と締結したパートナーシップは、月額プラットフォーム費用ゼロ・利用料50%オフ・最低契約なしという異例の条件を提示することで、その壁を正面から崩しにきた。州レベルの一括調達合意によって個々の機関が独自交渉する手間を省く、このモデルが他州・他国へ波及するかどうかは、政府機関のAI活用を語る上で注目に値する。",
+          "link": "https://techfeed.io/entries/6b13466601fd2761cd8a30e9?from=rss",
+          "publishedOn": "2026-12-04T23:01:58.791Z",
+          "wordCount": 7946,
+          "title": "カリフォルニア州がChatGPT Enterpriseを職員向けに月額費用ゼロ・利用料50%オフで導入 — 政府機関のAI調達モデルを変えるか",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1796425317/entries/heyjizajkaf4xc7dhqmq.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b13456f01fd2761cd8a30bf?from=rss",
+          "author": null,
+          "description": "12月3日、Digital Trendsが「Apple Watch's new AI features quietly captures bystander conversations, raises privacy alarms」と題した記事を公開した。Apple WatchのAI新機能「Siri Recap」と「Live Rewind」を有効化すると、周囲にいる第三者の会話——カフェでの雑談から、別室で行われていたセラピーセッションの内容まで——が無断で収音・要約されることが実機検証で確認され、プライバシー問題として注目を集めている。",
+          "link": "https://techfeed.io/entries/6b13456f01fd2761cd8a30bf?from=rss",
+          "publishedOn": "2026-12-04T22:57:51.880Z",
+          "wordCount": 7959,
+          "title": "Apple WatchのAI新機能、有効化するとカフェの他人の会話やセラピーセッションまで自動要約 — 記録される側には知る手段がない",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1796425071/entries/qcpjirtawcjmpbohsdvp.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b13456301fd2761cd8a30b9?from=rss",
+          "author": null,
+          "description": "12月4日、WordPress.comが「Free WordPress MCP on WordPress.com for ChatGPT and Claude」と題した記事を公開した。全プラン（無料プランを含む）でMCP接続を無料提供し、ChatGPTやClaudeといったAIツールからWordPress.comサイトの編集・公開・分析まで一括操作できるようになった。有料プランへの誘導なしに、すべてのユーザーが即日利用できる点が大きな特徴だ。",
+          "link": "https://techfeed.io/entries/6b13456301fd2761cd8a30b9?from=rss",
+          "publishedOn": "2026-12-04T22:57:39.022Z",
+          "wordCount": 7950,
+          "title": "WordPress.comがChatGPT・Claudeとの直接接続を全プラン無料開放 — AIからサイト編集・分析・公開まで操作可能に",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1796425057/entries/imspnxplxgwzhdbkyqhi.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b13455601fd2761cd8a30b6?from=rss",
+          "author": null,
+          "description": "12月2日、InfoQが「APIs in the Age of AI: What Changes, What Remains, and What Comes Next?」と題したポッドキャストエピソードを公開した。AIエージェントの台頭により、APIは「人間の開発者が呼び出すもの」から「エージェントが自律的に利用するもの」へと転換しつつある。この変化はドキュメントの書き方や粒度設計にとどまらず、「エージェントエクスペリエンス（AX）」という新たな設計軸の登場や、アウトカム指向APIへのパラダイムシフトまで含む根本的な問いを提起している。",
+          "link": "https://techfeed.io/entries/6b13455601fd2761cd8a30b6?from=rss",
+          "publishedOn": "2026-12-04T22:57:26.119Z",
+          "wordCount": 7966,
+          "title": "AIエージェントがAPIを「使う側」になる時代 — 設計の何を変え、何を残すべきか",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1796425045/entries/ovuo4nbyrgfkzy7dxlgy.png"
+        },
         {
           "id": "https://techfeed.io/categories/all/selections/daily/2026/12/4?from=rss",
           "author": null,
@@ -3341,16 +3446,6 @@
           "wordCount": 8095,
           "title": "数年分のSlackサポートログをRAGで食わせたら、新人でもベテラン並みの診断ができるAIができた話",
           "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1793920297/entries/nwmoodajmuiznltak3pf.png"
-        },
-        {
-          "id": "https://techfeed.io/categories/all/selections/daily/2026/11/5?from=rss",
-          "author": null,
-          "description": "<img src=\"https://cdn.image.st-hatena.com/image/scale/2d8fd0931664ec7c952d40b0178337fc05f699be/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn.user.blog.st-hatena.com%2Fdefault_entry_og_image%2F69020888%2F1637037505451613\"><br>すべてカテゴリー 2026年11月5日のTechFeed記事デイリーランキングです（日本語記事10本、英語記事10本）。<br>1位: E2Eテスト大全（あなたの知らない、E2Eテスト周辺の理論）（blog.kuniwak.com）<br>2位: Aterm設定画面、「PHP使ってないのに.php」なぜ？　NECに聞いた（www.itmedia.co.jp）<br>3位: 中国メーカー、出荷前のAndroid端末に犯罪用のバックドアを設置か　Googleが取引停止（www.itmedia.co.jp）<br>…ほか17本<br><a href=\"https://techfeed.io/categories/all/selections/daily/2026/11/5?from=rss\" target=\"_blank\">ランキングはこちらから</a><img src=\"https://techfeed.io/b?type=rss&path=http%3A%2F%2Ftechfeed.io%2Ffeeds%2Fcategories%2Fall\">",
-          "link": "https://techfeed.io/categories/all/selections/daily/2026/11/5?from=rss",
-          "publishedOn": "2026-11-05T14:59:59.059Z",
-          "wordCount": 7875,
-          "title": "【11月5日ランキング】E2Eテスト大全（あなたの知らない、E2Eテスト周辺の理論）／ほか19本",
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/2d8fd0931664ec7c952d40b0178337fc05f699be/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn.user.blog.st-hatena.com%2Fdefault_entry_og_image%2F69020888%2F1637037505451613"
         }
       ]
     },
@@ -3366,6 +3461,236 @@
       "siteUrl": "https://b.hatena.ne.jp/hotentry/it",
       "articles": [
         {
+          "id": "https://togetter.com/li/2778857",
+          "author": null,
+          "description": "꧁マイク・にあ・2世꧂ @nia_jikkyo やっぱり第60回 #キヤノンフォトコンテスト のこれAIじゃないかな ・座卓の下にみちみちに詰められた敷布団とも座布団とも言えない何か ・夏服なのにホットカーペットのような厚手の敷物 ・食器棚の上部に雑貨を飾る…？ これ以外にも不自然な点がいっぱいあるんだけど？？ pic.x.com/Gp...",
+          "link": "https://togetter.com/li/2778857",
+          "publishedOn": "2026-12-05T03:01:22.000Z",
+          "wordCount": 744,
+          "title": "キヤノンのフォトコンテスト入賞作品に「AI生成では？」と大激論…→被写体や撮影技術、RAWデータ…写真の真正性はどう証明できるのか？",
+          "imageUrl": "https://s.tgstc.com/ogp3/30688157009c98e0e775bf6ba55d5555-1200x630.jpeg"
+        },
+        {
+          "id": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+          "author": null,
+          "description": "米Google傘下のYouTubeは12月4日（現地時間）、AIによる音楽制作が広がる中、人間のアーティストを保護するための新たな取り組みを発表した。完全にAIで生成された楽曲を音楽サブスクリプションの収益分配の対象から外すほか、アーティストの歌声をAIで模倣したコンテンツを検出するツールを提供する。AI生成楽曲の配信...",
+          "link": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+          "publishedOn": "2026-12-05T00:50:36.000Z",
+          "wordCount": 1309,
+          "title": "YouTube、完全AI生成楽曲をサブスク収益の分配対象から除外へ　歌声のAI模倣を検出するツールも",
+          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/05/2000003748/10013853/2048"
+        },
+        {
+          "id": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+          "author": null,
+          "description": "Today we’re excited to announce the Release Candidate (RC) of TypeScript 7.1! npm install -D typescript@rc Let’s take a look at what’s new in TypeScript 7.1! What’s New Since the Beta? Since TypeScript 7.1 Beta, we’ve shipped a number of additions, refinements, and performance improvements. Beyon...",
+          "link": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+          "publishedOn": "2026-12-04T23:53:29.000Z",
+          "wordCount": 12071,
+          "title": "Announcing TypeScript 7.1 RC - TypeScript",
+          "imageUrl": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts7-1-rc-1.png"
+        },
+        {
+          "id": "https://qiita.com/murasamelabo/items/df5879377310054004a7",
+          "author": null,
+          "description": "※こんなタイトルを付けましたが、オンプレミス Active Directory を終息して、Entra ID に移行しよう、という記事ではありません。 TL;DR Active Directory の各概念について、概要、詳細、実機での動きまでを説明するドキュメント「How the Active Directory works 2026」を、GitHub で公開しました。 リポジトリ：http...",
+          "link": "https://qiita.com/murasamelabo/items/df5879377310054004a7",
+          "publishedOn": "2026-12-04T23:29:35.000Z",
+          "wordCount": 2108,
+          "title": "そろそろ Active Directory は終わりにしようか - Qiita",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmF2YXRhcnMxLmdpdGh1YnVzZXJjb250ZW50LmNvbSUyRnUlMkYzNTM4ODA3OCUzRnYlM0Q0P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1hYmNkODM1OTQ4ZmM0YzdmZGNlNDEwODFjNTg0Y2QwYg%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D5482d45acab938949836a5159e1fb65f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgxJTlEJUUzJTgyJThEJUUzJTgxJTlEJUUzJTgyJThEJTIwQWN0aXZlJTIwRGlyZWN0b3J5JTIwJUUzJTgxJUFGJUU3JUI1JTgyJUUzJTgyJThGJUUzJTgyJThBJUUzJTgxJUFCJUUzJTgxJTk3JUUzJTgyJTg4JUUzJTgxJTg2JUUzJTgxJThCJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9Y2E0YzE3YjNlNzM0Yzc1NmY3OTEzMzI3NTkwYzgxYjg&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBtdXJhc2FtZWxhYm8mdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz01NWU2OGQ0OTUxODRjYzRiYTIyNTNkMWNjYTg3ZTM5Zg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=3b6758fc0ab23b9051421416d88b8860"
+        },
+        {
+          "id": "https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/",
+          "author": null,
+          "description": "米マサチューセッツ工科大学の研究グループは世界約60機関で数学を研究する大学院生やポストドクター（博士研究員）を対象に実施したアンケート結果をまとめた。回答した約270人の約8割が人工知能（AI）の登場によって、進路を変えたり変更を検討したりしていると回答した。同大数学科博士課程に在籍するアナ・ブランデ...",
+          "link": "https://www.nikkei.com/article/DGXZQOSG034ZR0T01C26A2000000/",
+          "publishedOn": "2026-12-04T23:26:59.000Z",
+          "wordCount": 305,
+          "title": "数学専攻の大学院生ら「進路変更を検討」8割、AI発展で　 MIT調べ - 日本経済新聞",
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3974849003122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=f1854d78d187cad98f4be48c90b43d75"
+        },
+        {
+          "id": "https://togetter.com/li/2778803",
+          "author": null,
+          "description": "SeGEN 💚 @NomenSineCausa 病院の待合室でスマホから「早く〇〇しないとこの携帯電話は廃止されます。今すぐに･･･」と派手な警告音と一緒に鳴らしてる初老の女性がいた。声掛けたら案の定Android。FlowPDFというアプリ。明らかに詐欺なので削除方法をググってやってもらうも削除したそばからインストール開始。続く 2026...",
+          "link": "https://togetter.com/li/2778803",
+          "publishedOn": "2026-12-04T22:33:54.000Z",
+          "wordCount": 689,
+          "title": "病院の待合室で、女性のスマホから「早く◯◯しないと～」と派手な警告音…怪しいアプリを削除しても再インストールが始まる→「うちの親も」他人事ではないスマホのトラブル",
+          "imageUrl": "https://s.tgstc.com/ogp3/a012dc63273e2adc6ef7a1831d5fbc3f-1200x630.jpeg"
+        },
+        {
+          "id": "https://piyolog.hatenadiary.jp/entry/2026/12/05/032943",
+          "author": null,
+          "description": "2026年12月2日、Perplexityは自律型AIエージェントによる同社基盤への探索を検知して封じ込め、攻撃者のサーバーで他の企業を標的にした作戦も見つかったと公表しました。ここでは関連する情報をまとめます。 新規アカウントによる探索をログで検知 2026年10月下旬から11月上旬にかけ、攻撃者が自律型のLLMエージェント...",
+          "link": "https://piyolog.hatenadiary.jp/entry/2026/12/05/032943",
+          "publishedOn": "2026-12-04T22:19:15.000Z",
+          "wordCount": 1063,
+          "title": "Perplexityへの自律型AIエージェントによる攻撃についてまとめてみた - piyolog",
+          "imageUrl": "https://ogimage.blog.st-hatena.com/10257846132616586766/14729835035348656758/1796408983"
+        },
+        {
+          "id": "https://github.com/murasamelabo/how-ad-works",
+          "author": null,
+          "description": "本書は、Microsoft が TechNet で公開していた Windows Server 2003 の技術解説のうち、「How Domains and Forests Work」「How the Active Directory Replication Model Works」のように「How 〜 Works」と題した記事群から着想を得て、現行の Windows Server 2025 を対象に書き起こしたものです。 Active Directory は...",
+          "link": "https://github.com/murasamelabo/how-ad-works",
+          "publishedOn": "2026-12-04T22:07:14.000Z",
+          "wordCount": 5191,
+          "title": "GitHub - murasamelabo/how-ad-works: How the Active Directory works 2026 - Windows Server 2025 の Active Directory Domain Services の仕組みを解説する日本語の技術ドキュメント",
+          "imageUrl": "https://opengraph.githubassets.com/a35670d895b1ebc6fa458dd00b3efe90c7881eb525c767fb585ffc5dbf643f1b/murasamelabo/how-ad-works"
+        },
+        {
+          "id": "https://togetter.com/li/2778673",
+          "author": null,
+          "description": "Togetter編集部 X（旧Twitter）に日々流れる情報の中から、編集部がさまざまなポストを選び出し、わかりやすい形でお届けすることを大切にしています。新たな視点や世間の反応を添えることで、読者の皆様にとって安心・安全で価値あるコンテンツとすることを目指しています。詳しくは編集方針をご覧ください。 あわせて...",
+          "link": "https://togetter.com/li/2778673",
+          "publishedOn": "2026-12-04T17:13:48.000Z",
+          "wordCount": 662,
+          "title": "「不正アクセスは怖いからね！これでバッチリ！」ヨドバシに売ってる「LANケーブルロック」、本当に何のための商品なのか分からず怖い",
+          "imageUrl": "https://s.tgstc.com/ogp3/7169991950621a0207fc12e67c86646e-1200x630.jpeg"
+        },
+        {
+          "id": "https://soudai.hatenablog.com/entry/becoming-a-master",
+          "author": null,
+          "description": "そーだいなる Advent Calendar 2026 の 5日目です。 この記事は職人が一文字一文字、タイピングしています。 結論 素養と情熱。この2つが両方が揃っている必要がある。 求められる熟達度に対する素養が足りないとどんなに情熱があっても難しい 情熱がなくなるといくら素養があっても一定の熟達度を超えることは難しい 情...",
+          "link": "https://soudai.hatenablog.com/entry/becoming-a-master",
+          "publishedOn": "2026-12-04T16:17:28.000Z",
+          "wordCount": 665,
+          "title": "達人になるために必要なこと - そーだいなるらくがき帳",
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/23f1b0cac5e97fb9c8cc63ecc543b760d5d93aba/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FS%2FSoudai%2F20261204%2F20261204113946.png"
+        },
+        {
+          "id": "https://www.nikkei.com/article/DGXZQOUC04BY20U6A201C2000000/",
+          "author": null,
+          "description": "大創産業は4日、100円ショップ「ダイソー」の商品の店舗取り寄せサービスの受け付けを停止したと発表した。不正アクセスでサービスを利用した顧客の個人情報26万6080件が漏洩したことが判明した。2021年2月18日〜26年11月30日に店舗取り寄せを利用した顧客の個人情報が流出した。氏名、電話番号、注文した商品と数量、受...",
+          "link": "https://www.nikkei.com/article/DGXZQOUC04BY20U6A201C2000000/",
+          "publishedOn": "2026-12-04T14:33:32.000Z",
+          "wordCount": 323,
+          "title": "ダイソー、商品の店舗取り寄せ停止　不正アクセスで顧客情報26万件漏洩 - 日本経済新聞",
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3984964004122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.72&fp-y=0.7&h=630&w=1200&s=e45b788856cd7659739fcb0ad825dfb6"
+        },
+        {
+          "id": "https://hnw.hatenablog.com/entry/2026/12/04/214758",
+          "author": null,
+          "description": "2026年12月2日、米国家安全保障局（NSA）が耐量子計算機暗号（PQC）への移行を急ぐよう勧告を出しました。 米政府の共同声明によると、AIによる数学上の新たな発見があり、現在使われている暗号の一部の安全性に影響があるとのことです。具体的な内容は公表されていませんが、256bitの楕円曲線暗号（特にNIST P-256）が...",
+          "link": "https://hnw.hatenablog.com/entry/2026/12/04/214758",
+          "publishedOn": "2026-12-04T14:22:56.000Z",
+          "wordCount": 945,
+          "title": "macOS標準のsshで耐量子暗号が優先されていない件 - hnwの日記",
+          "imageUrl": "https://ogimage.blog.st-hatena.com/10257846132618606794/14729835035348578464/1796389359"
+        },
+        {
+          "id": "https://gigazine.net/news/20261204-winhance/",
+          "author": null,
+          "description": "Windowsの初期設定では普段使わない標準機能やOneDrive・Copilotの整理に時間がかかるうえ、別のPCをセットアップするたびに同じ作業を繰り返すことになります。そこで、こうした余計な機能を無料で選んで削除しアップデート後の再インストールも防げるほか、設定を保存して別PCにも簡単に繰り返し適用できるユーティリ...",
+          "link": "https://gigazine.net/news/20261204-winhance/",
+          "publishedOn": "2026-12-04T14:07:29.000Z",
+          "wordCount": 4345,
+          "title": "Windowsの余計な機能やOneDrive・Copilotなどを選んで削除できる「Winhance」、別PCにも簡単に繰り返し適用可能で初期設定の手間を減らせる",
+          "imageUrl": "https://i.gzn.jp/img/2026/12/04/winhance/00.png"
+        },
+        {
+          "id": "https://dev.classmethod.jp/articles/migrate-aws-vault-to-aws-credential-daemon/",
+          "author": null,
+          "description": "aws loginの平文キャッシュが気になりaws-vaultを使い続けていた方へ。re:Invent 2026で登場したAWS Credential Daemon(aws-loginプロバイダー)なら、長期キー廃止とセキュアな保管を両立できます。設定比較や誤アカウント防止の検証結果を紹介します データ事業本部の大谷(おおや)です。 これまでローカル開発の AWS 認...",
+          "link": "https://dev.classmethod.jp/articles/migrate-aws-vault-to-aws-credential-daemon/",
+          "publishedOn": "2026-12-04T13:47:07.000Z",
+          "wordCount": 7953,
+          "title": "aws-vaultからAWS Credential Daemonへ移行してみた | DevelopersIO",
+          "imageUrl": "https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1790875157/eyecatch/zettwdjcftbeaqfmbezn.png"
+        },
+        {
+          "id": "https://azukiazusa.dev/blog/tanstack-oracles/",
+          "author": null,
+          "description": "ソフトウェアテストにおける「テストオラクル（test oracle）」とは、任意の入力に対して本来の正しい期待結果を教えてくれる判断基準や仕組みを指す専門用語です。語源は「神託（正しい答えを授ける存在）」を意味するラテン語の oraculum にあり、アラン・チューリングの計算理論（神託機械）を経て、1970〜80 年代の...",
+          "link": "https://azukiazusa.dev/blog/tanstack-oracles/",
+          "publishedOn": "2026-12-04T13:29:28.000Z",
+          "wordCount": 13540,
+          "title": "独立モデルとミューテーション検証で仕様を守る TanStack Oracles 入門",
+          "imageUrl": "https://ogp.azukiazusa.dev/blog/ogp/tanstack-oracles.png"
+        },
+        {
+          "id": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+          "author": null,
+          "description": "導入 ナウキャストCTOの隅田です。 コーディングエージェント周りで面白いトピックが社内にたくさんあり、何とか時間を確保して発信していかねばと思っています。いいね&ブクマしてもらえると私が発信に時間を使う理由がちゃんと出来るので、面白いと思って頂ければ是非お願いします！ 余談ですが、テックブログの執筆ス...",
+          "link": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+          "publishedOn": "2026-12-04T13:28:14.000Z",
+          "wordCount": 588,
+          "title": "コーディングエージェントのハーネスは自作せよ（このように）",
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--2ZovuoAI--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2582%25B3%25E3%2583%25BC%25E3%2583%2587%25E3%2582%25A3%25E3%2583%25B3%25E3%2582%25B0%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E3%2581%25AE%25E3%2583%258F%25E3%2583%25BC%25E3%2583%258D%25E3%2582%25B9%25E3%2581%25AF%25E8%2587%25AA%25E4%25BD%259C%25E3%2581%259B%25E3%2582%2588%25EF%25BC%2588%25E3%2581%2593%25E3%2581%25AE%25E3%2582%2588%25E3%2581%2586%25E3%2581%25AB%25EF%25BC%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E9%259A%2585%25E7%2594%25B0%2520%25E6%2595%25A6%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2NjOTE1NmJhMjEuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Finatext%2520Tech%2520Blog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M3NTNhOGJlZDkuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
+        {
+          "id": "https://buildersbox.corp-sansan.com/entry/2026/12/04/150000",
+          "author": null,
+          "description": "こんにちは、技術本部 Bill One EX プロダクト開発部 Mobile Applicationグループに所属しているヤズジュ夢佐です。 私の所属しているチームは、Flutter製のモバイルアプリ「Bill One経費」の開発に携わっています。 このアプリのUnit Test実行やアプリ配布などのCI/CD workflowには、GitHub Actionsを使っています。 長...",
+          "link": "https://buildersbox.corp-sansan.com/entry/2026/12/04/150000",
+          "publishedOn": "2026-12-04T12:31:36.000Z",
+          "wordCount": 1181,
+          "title": "GitHub ActionsのrunnerをBlacksmithに乗り換えたらCI/CDが安くて速くなった話 - Sansan Tech Blog",
+          "imageUrl": "https://ogimage.blog.st-hatena.com/10257846132608666252/14729835035344156357/1796364007"
+        },
+        {
+          "id": "https://togetter.com/li/2778630",
+          "author": null,
+          "description": "野溝のみぞう🎯11/23技術書典21「し20」 @nomizooone 去年くらいまでは確定申告のためにヒイヒイ言っていましたが。ふと思い立って領収書の処理をAIに任せたらあっという間に終わって最高。ついでにお金の管理は全て任せます。もう私はそういうの無理です。ありがとうありがとう 2026-11-13 23:50:45",
+          "link": "https://togetter.com/li/2778630",
+          "publishedOn": "2026-12-04T11:39:27.000Z",
+          "wordCount": 661,
+          "title": "ふと思い立って確定申告をAIに任せたらあっという間に終わって最高→けっこう間違っていたらしく人間の税理士に私が怒られています「現代の寓話」",
+          "imageUrl": "https://s.tgstc.com/ogp3/5cca7e2b0a6c573be8d621688e63f179-1200x630.jpeg"
+        },
+        {
+          "id": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
+          "author": null,
+          "description": "ZOZOは12月4日、ZOZOTOWNの開発環境のデータベースで保存していた取引先や従業員の情報が漏えいした、もしくはその可能性があると発表した。同社は11月27日、最大594万人分の注文情報が漏えいした可能性を発表しており、その後の調査で追加の流出が判明した。 新たに漏えいした情報は、取引先の会社名もしくは屋号、住所...",
+          "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
+          "publishedOn": "2026-12-04T11:19:26.000Z",
+          "wordCount": 1306,
+          "title": "ZOZO、取引先1506社の振込口座情報も漏えい　開発環境、顧客データはマスキングも他は対象外",
+          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/04/2000003745/10013844/2048"
+        },
+        {
+          "id": "https://kai-you.net/article/97341",
+          "author": null,
+          "description": "バーチャルアーティスト／音声合成ソフトウェア・OИE（オネ）のキャラクターボイスを、歌手の後藤真希さんが担当していたことが12月4日に発表された。 2015年のデビュー以来、11年間にわたって非公開とされてきた情報が明かされた形だ。 2027年1月9日（土）には、ヒューリックホール東京で開催される初のワンマンライブ...",
+          "link": "https://kai-you.net/article/97341",
+          "publishedOn": "2026-12-04T11:14:32.000Z",
+          "wordCount": 595,
+          "title": "後藤真希、音声合成ソフト「OИE」の声担当だと公表　11年前の開発秘話が明らかに",
+          "imageUrl": "https://img.kai-you.net/storage/2026/12/864b3418-ac4c-494c-a7ed-864c0d7ddf15/jpg/ONE_gotomaki.jpg"
+        },
+        {
+          "id": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162195.html",
+          "author": null,
+          "description": "じゃんぱらは12月4日（金）、同社が運営する通販サイトに第三者による不正アクセスがあり、最大16名の顧客の氏名が漏えいした可能性があると発表した。",
+          "link": "https://akiba-pc.watch.impress.co.jp/docs/news/news/2162195.html",
+          "publishedOn": "2026-12-04T11:11:27.000Z",
+          "wordCount": 4778,
+          "title": "じゃんぱらの通販サイトに不正アクセス、最大16名の氏名が漏えいした可能性",
+          "imageUrl": "https://akiba-pc.watch.impress.co.jp/img/ah/list/2162/195/s1.jpg"
+        },
+        {
+          "id": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+          "author": null,
+          "description": "このたび、当社が提供する「Josys」において第三者による不正アクセスが発生し、お客様にご登録いただいていた外部アプリケーション連携用のアクセスキーが窃取された可能性があることが判明いたしました。 ご利用企業の皆様、ならびに関係する皆様に多大なるご迷惑とご心配をおかけしておりますことを、深くお詫び申し...",
+          "link": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+          "publishedOn": "2026-12-04T11:10:58.000Z",
+          "wordCount": 1978,
+          "title": "当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤",
+          "imageUrl": null
+        },
+        {
+          "id": "https://togetter.com/li/2777776",
+          "author": null,
+          "description": "ちゅなちゃん @2727_275 Amazonのブラックフライデーセールでワイヤレスイヤホン買おうかなと思ったけどおすすめある？ スマホ用 今まで使ってたのはANKERのSoundcore 2026-12-02 10:49:27",
+          "link": "https://togetter.com/li/2777776",
+          "publishedOn": "2026-12-04T11:00:21.000Z",
+          "wordCount": 796,
+          "title": "ワイヤレスイヤホンのおすすめ教えて「今年はSONYのM6が最強」「Xiaomiが3000円以下で高コスパ」",
+          "imageUrl": "https://s.tgstc.com/ogp3/ab8cb0f9397470d382998bb04103e850-1200x630.jpeg"
+        },
+        {
           "id": "https://forest.watch.impress.co.jp/docs/news/2161830.html",
           "author": null,
           "description": "米Dockerは12月1日（現地時間）、独自の仮想化基盤「Docker VMM」を一般提供（GA）すると発表した。Windows（x86）、macOS、Linuxの「Docker Desktop 4.101」以降で利用できる。",
@@ -3374,6 +3699,16 @@
           "wordCount": 5050,
           "title": "「Docker Desktop」の仮想化基盤「Docker VMM」が一般提供、メモリを自動回収しファイル操作を高速化／新規インストールの既定へ段階的に移行、従来のバックエンドも引き続きサポート",
           "imageUrl": "https://forest.watch.impress.co.jp/img/wf/list/2161/830/docker2026.jpg"
+        },
+        {
+          "id": "https://www.bbc.com/japanese/articles/cmj4rlvgv72zo",
+          "author": null,
+          "description": "イギリスのカニシュカ・ナラヤンAI担当相は2日、AI関連の混乱から身を守るため、イギリスに住むすべての人が、予備の銀行口座の開設を検討すべきだと述べた。 複数の口座を持っていれば、一つの銀行がサイバー攻撃を受けたり、あるいは（より可能性が高い）システム障害に見舞われたりした場合に、別の口座から現金を引...",
+          "link": "https://www.bbc.com/japanese/articles/cmj4rlvgv72zo",
+          "publishedOn": "2026-12-04T10:13:30.000Z",
+          "wordCount": 1626,
+          "title": "英閣僚、予備の銀行口座開設を国民に推奨　金融機関へのサイバー攻撃に備え - BBCニュース",
+          "imageUrl": "https://ichef.bbci.co.uk/news/1200/branded_japanese/4563/live/6eaec1a0-ee35-11f1-a094-5fdc692f3e33.jpg"
         },
         {
           "id": "https://gigazine.net/news/20261204-openeurollm-prelude-9b/",
@@ -3394,6 +3729,26 @@
           "wordCount": 55,
           "title": "不正アクセス発生による個人情報漏えいのおそれに関するお知らせ | 株式会社じゃんぱら",
           "imageUrl": null
+        },
+        {
+          "id": "https://japan.cnet.com/article/35255842/",
+          "author": null,
+          "description": "国土交通省は12月3日、レベル4の自動運転車が赤信号で交差点に進入するなど、システムの安全性に重大な影響を及ぼすおそれのある事故や異常が起きた場合、タクシー事業者など車の使用者に報告を義務づける方針を発表した。2027年中にも無人タクシーの商用運行が始まると見込み、制度整備を進める。",
+          "link": "https://japan.cnet.com/article/35255842/",
+          "publishedOn": "2026-12-04T09:28:23.000Z",
+          "wordCount": 3231,
+          "title": "レベル4自動運転、事故に至らない「ヒヤリハット」も報告義務化へ　国交省が指針",
+          "imageUrl": "https://japan.cnet.com/storage/2026/12/04/5545e2d3966456ae6330773cd428f6f8/03.jpg"
+        },
+        {
+          "id": "https://automaton-media.com/articles/newsjp/20261204-482805/",
+          "author": null,
+          "description": "';target.appendChild(exp);var opened=false;function openAd(){if(opened)return;opened=true;trig.classList.add('is-gone');exp.classList.add('is-open');var cs=document.getElementById('tspHCursorStyle');if(cs&&cs.parentNode)cs.parentNode.removeChild(cs);}trig.addEventListener('click',openAd);var clos...",
+          "link": "https://automaton-media.com/articles/newsjp/20261204-482805/",
+          "publishedOn": "2026-12-04T09:05:50.000Z",
+          "wordCount": 14365,
+          "title": "勢いに乗るゲームエンジン「Godot」、コンソール向け移植機能を無償化へ。最低でも“年間約13万円”の利用料がタダに - AUTOMATON",
+          "imageUrl": "https://automaton-media.com/wp-content/uploads/2026/12/20261204-482805-header.jpg"
         },
         {
           "id": "https://www.itmedia.co.jp/news/article/2612/04/2000003730/",
@@ -3424,6 +3779,16 @@
           "wordCount": 467,
           "title": "当社システムへの不正アクセスによる情報漏えいに関するお詫びとお知らせ（第二報） - 株式会社ZOZO",
           "imageUrl": "https://corp.zozo.com/assets/images/sns-zozo.png"
+        },
+        {
+          "id": "https://piyolog.hatenadiary.jp/entry/2026/12/04/172241",
+          "author": null,
+          "description": "2026年11月30日、イタリアのデジタル権利団体Osservatorio NessunoがスパイウェアUltraMobの解析結果を公表しました。イタリアの利用者に向けて配布されたAndroidとiPhone向けのスパイウェアで、iOS版はApp Storeに掲載されていました。ここでは関連する情報をまとめます。 UltraMobとは何か Osservatorio Nessunoが「lo...",
+          "link": "https://piyolog.hatenadiary.jp/entry/2026/12/04/172241",
+          "publishedOn": "2026-12-04T08:33:27.000Z",
+          "wordCount": 1112,
+          "title": "App Storeで見つかったスパイウェアUltraMobについてまとめてみた - piyolog",
+          "imageUrl": "https://ogimage.blog.st-hatena.com/10257846132616586766/14729835035348477832/1796372582"
         },
         {
           "id": "https://www.lycorp.co.jp/ja/privacy-security/announcement/021037/",
@@ -3464,6 +3829,16 @@
           "wordCount": 953,
           "title": "楽天証券の情報漏えい、原因は検証環境に置いた未加工の本番データ　WAFの設定漏れを突かれSQLインジェクションで侵入 | テクノエッジ TechnoEdge",
           "imageUrl": "https://www.techno-edge.net/imgs/ogp_f/36401.png"
+        },
+        {
+          "id": "https://togetter.com/li/2778527",
+          "author": null,
+          "description": "『月刊住職』編集部 @GEKKANJUSHOKU 12/3『朝日新聞』第１面広告。『月刊住職』12月号（1,980円）発売中！ネット書店では１冊からご注文可能です。そして待望の『本当の仏教　第６巻』（鈴木隆泰著）がついに発売になりました。３年ぶり反響続々。#月刊住職　#鈴木隆泰 pic.x.com/nTltHvp5oW 2026-12-03 08:43:46",
+          "link": "https://togetter.com/li/2778527",
+          "publishedOn": "2026-12-04T08:05:21.000Z",
+          "wordCount": 691,
+          "title": "月刊住職、今月号も煩悩まみれで良い「寺への相談が減ったのはAIのせい」「法事はスライドショーで大成功！」面白すぎる見出しが話題に…「本当の仏教」もいい味出している",
+          "imageUrl": "https://s.tgstc.com/ogp3/c99f46f78095b09f5c1e36c127e6daf9-1200x630.jpeg"
         },
         {
           "id": "https://gigazine.net/news/20261204-tokedex-multi-provider-token-router/",
@@ -11204,156 +11579,6 @@
           "wordCount": 7360,
           "title": "GitHub - tanakh/plamo-translate-desktop",
           "imageUrl": "https://opengraph.githubassets.com/f86f78c6e2c636d3db5f9969a557cb429b9ef05d936d3f900fde81ea4c463f45/tanakh/plamo-translate-desktop"
-        },
-        {
-          "id": "https://gigazine.net/news/20261105-winevdm/",
-          "author": null,
-          "description": "古いWindows向けのゲームや業務用アプリケーションを現在のPCで使おうとしても、16ビットで開発されたソフトウェアは64ビット版Windowsの標準機能では実行できません。Windows 3.1などのOSを仮想マシンにインストールする方法もありますが、16ビットアプリケーションをWindows 11で直接動かせるようにする無料のオープン...",
-          "link": "https://gigazine.net/news/20261105-winevdm/",
-          "publishedOn": "2026-11-05T14:08:06.000Z",
-          "wordCount": 4316,
-          "title": "64ビット版Windows上でWindows 3.1までの時代の16ビット版Windowsアプリを動かす「winevdm on 64-bit Windows」",
-          "imageUrl": "https://i.gzn.jp/img/2026/11/05/winevdm/00.png"
-        },
-        {
-          "id": "https://www.mobtown.jp/article/old-engineer/",
-          "author": null,
-          "description": "最近、生成AIによるバイブコーディングが一般化していくにつれて、自分の中でそことの向き合い方を考えていました。 個人的には、生成AIの出力をそのまま鵜呑みにするのではなく、内容を理解し必要に応じて訂正した上で、自分の責任として成果物を出すのがエンジニアリングだ—、というのが今の自分の結論でした。 それは...",
-          "link": "https://www.mobtown.jp/article/old-engineer/",
-          "publishedOn": "2026-11-05T13:24:35.000Z",
-          "wordCount": 35,
-          "title": "自分は旧時代のエンジニアになってしまったのでは",
-          "imageUrl": "https://www.mobtown.jp/_astro/blog-placeholder-1.Bx0Zcyzv.jpg"
-        },
-        {
-          "id": "https://sshhole.com/",
-          "author": null,
-          "description": "*sshole so openssh on musl linux (alpine, openwrt, buildroot, yocto, and a lot of the docker images you've pulled) has had a little problem since 2016. accounts that should never take a password at all (root, your key-only deploy user, ldap users, the default user on alpine's aws and azure images...",
-          "link": "https://sshhole.com/",
-          "publishedOn": "2026-11-05T12:50:42.000Z",
-          "wordCount": 1203,
-          "title": "*sshole · sshhole.com",
-          "imageUrl": null
-        },
-        {
-          "id": "https://k-tai.watch.impress.co.jp/docs/news/2154103.html",
-          "author": null,
-          "description": "NTTドコモは、外部からの不正アクセスにより一部ユーザーの個人情報が漏洩したと明らかにした。",
-          "link": "https://k-tai.watch.impress.co.jp/docs/news/2154103.html",
-          "publishedOn": "2026-11-05T11:17:26.000Z",
-          "wordCount": 4890,
-          "title": "ドコモに不正アクセス、最大約30万件の個人情報が漏えい",
-          "imageUrl": "https://k-tai.watch.impress.co.jp/img/ktw/list/2154/103/01.jpg"
-        },
-        {
-          "id": "https://www.ipa.go.jp/digital/kaihatsu/youkyu-kanri.html",
-          "author": null,
-          "description": "独立行政法人情報処理推進機構（IPA）は、AIが社会や産業の基盤となる時代に求められる要求管理の考え方と実践を解説した「AI時代の要求管理ハンドブック」を公開しました。 AIやデータ、ソフトウェアの活用が広がり、ビジネス環境や技術が急速に変化する中、組織や社会が「何を実現したいのか」を明確にし、その目的を...",
-          "link": "https://www.ipa.go.jp/digital/kaihatsu/youkyu-kanri.html",
-          "publishedOn": "2026-11-05T10:17:16.000Z",
-          "wordCount": 552,
-          "title": "AI時代の要求管理ハンドブック ～経営・現場・開発がともに描く、問いから実現への道筋～ | 社会・産業のデジタル変革 | IPA 独立行政法人 情報処理推進機構",
-          "imageUrl": "https://www.ipa.go.jp/k3q2q400000050d7-img/k3q2q400000050dg.jpg"
-        },
-        {
-          "id": "https://speakerdeck.com/3l4l5/techniques-for-habit-formation",
-          "author": null,
-          "description": "第一回 きたく.dev で発表した内容です！ https://kitaku.connpass.com/event/379563/",
-          "link": "https://speakerdeck.com/3l4l5/techniques-for-habit-formation",
-          "publishedOn": "2026-11-05T06:16:47.000Z",
-          "wordCount": 1797,
-          "title": "習慣化するための技術 / Techniques for Habit Formation",
-          "imageUrl": "https://files.speakerdeck.com/presentations/c7065cfdfcfe477b8017ffce9592ae4c/slide_0.jpg?38328283"
-        },
-        {
-          "id": "https://av.watch.impress.co.jp/docs/news/2153831.html",
-          "author": null,
-          "description": "全国無料放送のBS12 トゥエルビを運営するワールド・ハイビジョン・チャンネルは、釣りビジョンが運営するBSデジタル放送チャンネル「BS釣りビジョン」に係る事業譲渡について合意し、2027年4月に無料BS放送の新たな放送を開始する。これにより、既存のBS12と合わせた2チャンネル体制となる予定。",
-          "link": "https://av.watch.impress.co.jp/docs/news/2153831.html",
-          "publishedOn": "2026-11-05T02:50:52.000Z",
-          "wordCount": 4655,
-          "title": "BS12、'27年4月から2ch体制に。「BS釣りビジョン」を承継",
-          "imageUrl": "https://av.watch.impress.co.jp/img/avw/list/2153/831/WS000088.jpg"
-        },
-        {
-          "id": "https://news.web.nhk/newsweb/na/nd-20261105de70776",
-          "author": null,
-          "description": "NTTドコモは、自社のサーバーが不正アクセスを受けた可能性が高いとして、インターネット上で料金プランの変更などができる「My docomo」と、スマートフォンなどを購入できるオンラインショップのサービ…",
-          "link": "https://news.web.nhk/newsweb/na/nd-20261105de70776",
-          "publishedOn": "2026-11-05T02:38:53.000Z",
-          "wordCount": 446,
-          "title": "ドコモに不正アクセスの可能性 オンラインサービス停止 | NHKニュース",
-          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261105de70776/20261105de70776_E0000003646_1_l.jpg"
-        },
-        {
-          "id": "https://developers.freee.co.jp/entry/lean-formal-verification-ai-agent-guardrails",
-          "author": null,
-          "description": "こんにちは。エンジニアの kyasu です（GitHub / LinkedIn）。 業務ルールが十数条、数十条と増えると、AI エージェントは悪意なく判断を誤ります。同じ依頼を同じように出しても、1 回目は正しく返金したのに、2 回目は条件を一つ読み落とす。業務システムとしては、これが一番困ります。 そこで、業務ルールを Lean の...",
-          "link": "https://developers.freee.co.jp/entry/lean-formal-verification-ai-agent-guardrails",
-          "publishedOn": "2026-11-05T01:53:25.000Z",
-          "wordCount": 1949,
-          "title": "定理証明ガードレールで AI エージェントに業務ルールを守らせる - freee Developers Hub",
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/7e0626a0b3d076430a7995baf34c76d7ac15cc12/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkyasu2050%2F20261026%2F20261026221051.png"
-        },
-        {
-          "id": "https://www.yomiuri.co.jp/national/20261105-GYT1T00091/",
-          "author": null,
-          "description": "【読売新聞】　警察庁は４日、米グーグル社と連携し、「家庭用ＩｏＴ機器」をサイバー攻撃の中継地点として悪用できるようにしていた指令サーバーを無効化したと発表した。中国の業者が機器の製造段階で不正なソフトウェアを仕込んでいたという。グー",
-          "link": "https://www.yomiuri.co.jp/national/20261105-GYT1T00091/",
-          "publishedOn": "2026-11-05T01:46:37.000Z",
-          "wordCount": 1667,
-          "title": "家庭のＩｏＴ機器１３０万台をサイバー攻撃の中継地点に悪用、指令サーバーを無効化…警察庁・グーグル",
-          "imageUrl": "https://www.yomiuri.co.jp/media/2026/11/20261105-GYT1I00155-1.jpg?type=ogp"
-        },
-        {
-          "id": "https://gihyo.jp/admin/serial/01/ubuntu-recipe/0933",
-          "author": null,
-          "description": "AIの進化とともに、発見・報告される脆弱性の数が増え、攻撃可能になるまでの期間がどんどん短くなっています。その結果、日々の業務において手元のOSやコンテナイメージ等の確認に追われている方も多いことでしょう。今回はUbuntuシステムにおいて、簡単に脆弱性状況を確認する手段をいくつか紹介します。 Ubuntuにおけ...",
-          "link": "https://gihyo.jp/admin/serial/01/ubuntu-recipe/0933",
-          "publishedOn": "2026-11-05T01:44:29.000Z",
-          "wordCount": 1154,
-          "title": "第933回　Ubuntuが特定のCVEに対応できているかの確認方法 | gihyo.jp",
-          "imageUrl": "https://gihyo.jp/assets/images/admin/serial/01/ubuntu-recipe/0933/cover1.png"
-        },
-        {
-          "id": "https://www.preferred.jp/ja/blog/tech/plamo-3-translate-weight-release",
-          "author": null,
-          "description": "Read this article in English. 概要翻訳特化LLM PLaMo 3 Translateの重みをHugging Faceで公開しました。0.8B、2B、8B、31Bの4サイズのモデルを開発・公開しており、最小の0.8Bモデルでも、日英および日本語↔多言語で30倍以上大きな既存の翻訳特化LLMを上回る性能を達成しました。開発の鍵は、「トーナメント式データ合...",
-          "link": "https://www.preferred.jp/ja/blog/tech/plamo-3-translate-weight-release",
-          "publishedOn": "2026-11-05T01:24:42.000Z",
-          "wordCount": 5036,
-          "title": "PLaMo 3 Translate：世界最高クラスの翻訳特化LLMの重み公開と開発秘話｜株式会社Preferred Networks",
-          "imageUrl": "https://pfn-web-static-contents-kuroco.s3.ap-northeast-1.amazonaws.com/files/topics/1814_ext_7_0.png?response-content-disposition=attachment%3B%20filename%2A%3DUTF-8%27%27benchmark.png&response-content-type=image%2Fpng&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAU6WUUW4WRBGES7WL%2F20261104%2Fap-northeast-1%2Fs3%2Faws4_request&X-Amz-Date=20261104T235039Z&X-Amz-SignedHeaders=host&X-Amz-Expires=604800&X-Amz-Signature=3127ab262647188b388429cfa145250538e09970c48cbf7ab636cb710c58594c"
-        },
-        {
-          "id": "https://www.itmedia.co.jp/news/article/2611/05/2000002890/",
-          "author": null,
-          "description": "フランスの公的血液事業機関「フランス血液機構」（Établissement français du sang、EFS）は11月3日（現地時間）、冷蔵設備を管理する委託業者がサイバー攻撃を受け、EFSの3施設にある冷蔵室の温度制御システムに異常が発生したと発表した。血液製剤などへの被害はなかったという。 攻撃が発生したのは11月2日。EFS自体...",
-          "link": "https://www.itmedia.co.jp/news/article/2611/05/2000002890/",
-          "publishedOn": "2026-11-05T00:55:08.000Z",
-          "wordCount": 1113,
-          "title": "仏血液センターの冷蔵設備にサイバー攻撃　温度設定を不正変更、血液製剤への被害は回避",
-          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2611/05/2000002890/10011343/2048"
-        },
-        {
-          "id": "https://gihyo.jp/article/2026/10/engineer-ai-sounding-board-02",
-          "author": null,
-          "description": "例えば、あなたが入社2年目のエンジニアで、見たことも聞いたこともない社内ツールの改善を任されたとします。そのような未知のツールであっても、AIにツールの概要と利用者データを共有し、改善すべきポイントとその優先順位を整理させれば、はじめに手をつけるべき点が見えてきます（Plan⁠）⁠。AIに相談しつつ改修コー...",
-          "link": "https://gihyo.jp/article/2026/10/engineer-ai-sounding-board-02",
-          "publishedOn": "2026-11-05T00:18:46.000Z",
-          "wordCount": 436,
-          "title": "エンジニアの成長速度は、試行錯誤を重ねた回数で決まる | gihyo.jp",
-          "imageUrl": "https://gihyo.jp/assets/images/article/2026/10/engineer-ai-sounding-board-02/engineer-ai-sounding-board-02-golden.png"
-        },
-        {
-          "id": "https://av.watch.impress.co.jp/docs/review/review/2152900.html",
-          "author": null,
-          "description": "あなたの押し入れの中に、しまったままのAndroidスマホはないだろうか？",
-          "link": "https://av.watch.impress.co.jp/docs/review/review/2152900.html",
-          "publishedOn": "2026-11-05T00:06:50.000Z",
-          "wordCount": 4796,
-          "title": "【レビュー】 使わなくなったAndroidスマホが音楽プレーヤーに、無料アプリ「reTONE」使ってみた",
-          "imageUrl": "https://av.watch.impress.co.jp/img/avw/list/2152/900/1.jpg"
         }
       ]
     }
