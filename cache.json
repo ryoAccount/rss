@@ -230,16 +230,6 @@
           "wordCount": 3996,
           "title": "When Everything Has Changed, What Do We Do Next?",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/06/brain-gears.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=395816",
-          "author": "Lee Meyer",
-          "description": "Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single predictable, holistic effect driven by one progress value.\nStaggering Scroll-Driven Animations with animation-range-start originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/",
-          "publishedOn": "2026-11-16T16:47:05.000Z",
-          "wordCount": 3563,
-          "title": "Staggering Scroll-Driven Animations with animation-range-start",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/06/staggered-items.png"
         }
       ]
     },
@@ -375,6 +365,16 @@
       "feedUrl": "https://www.freecodecamp.org/news/rss/",
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
+        {
+          "id": "6b21921bbf48f6d0600fc926",
+          "author": "Rohit Lakhotia",
+          "description": "Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending",
+          "link": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/",
+          "publishedOn": "2026-12-15T19:16:43.000Z",
+          "wordCount": 5769,
+          "title": "How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6205892b-6126-46ca-8dee-55b59f6f89da.png"
+        },
         {
           "id": "6b208df72dc25ad043ca9864",
           "author": "Samuel Emediong Thomas",
@@ -772,6 +772,106 @@
       "feedUrl": "https://techfeed.io/feeds/categories/all",
       "siteUrl": "http://techfeed.io/categories/all",
       "articles": [
+        {
+          "id": "https://techfeed.io/categories/all/selections/daily/2026/12/16?from=rss",
+          "author": null,
+          "description": "<img src=\"https://res.cloudinary.com/techfeed/image/upload/c_fill,w_1200,h_630/v1797287609/entries/duznfoje5kbqhslqtjrn.png\"><br>すべてカテゴリー 2026年12月16日のTechFeed記事デイリーランキングです（日本語記事10本、英語記事10本）。<br>1位: AnthropicのCEOが同業他社に苦言——「AIはNvidiaのGPUとは違う、バグフィックスと同列に扱うな」<br>2位: Google、Gmailなどへの他社AIのアクセスを規制　指定の接続方法を義務化（japan.cnet.com）<br>3位: セコムトラストシステムズのサーバー証明書の失効についてまとめてみた（piyolog.hatenadiary.jp）<br>…ほか17本<br><a href=\"https://techfeed.io/categories/all/selections/daily/2026/12/16?from=rss\" target=\"_blank\">ランキングはこちらから</a><img src=\"https://techfeed.io/b?type=rss&path=http%3A%2F%2Ftechfeed.io%2Ffeeds%2Fcategories%2Fall\">",
+          "link": "https://techfeed.io/categories/all/selections/daily/2026/12/16?from=rss",
+          "publishedOn": "2026-12-16T14:59:59.059Z",
+          "wordCount": 7883,
+          "title": "【12月16日ランキング】AnthropicのCEOが同業他社に苦言——「AIはNvidiaのGPUとは違う、バグフィックスと同列に扱うな」／ほか19本",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797287609/entries/duznfoje5kbqhslqtjrn.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b21c98001fd2761cd90c2b9?from=rss",
+          "author": null,
+          "description": "12月15日、Analytics India Magazineが「India's GCCs Will Pay a Premium for AI Talent. Just Not Their Own」と題した記事を公開した。雇用主の3分の2がAI人材にプレミアムを支払っていると答える一方、AIに携わる社員の54%は報酬が横ばいか下落していると報告している——この数字の乖離が、インドのグローバル・ケイパビリティ・センター（GCC）で起きている構造的な歪みを端的に示している。",
+          "link": "https://techfeed.io/entries/6b21c98001fd2761cd90c2b9?from=rss",
+          "publishedOn": "2026-12-15T23:13:04.229Z",
+          "wordCount": 7974,
+          "title": "インドの外資系IT拠点、外部AI人材に市場の4倍の報酬を払う一方で社内人材への還元は遅れ — 求人10件に対してエンジニア1人という供給不足が加速する",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797376382/entries/vbfr3rdy6iiffsbeicdf.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b21c96801fd2761cd90c273?from=rss",
+          "author": null,
+          "description": "12月16日、The Decoderが「Deepseek's newest model beat rivals on hacking performance and price」と題した記事を公開した。AIモデルがサイバー攻撃の実行能力を競うベンチマークで、中国発のAIスタートアップDeepSeekの最新モデルがトップに立った。しかも、評価対象となった20モデルの中で最も安く、最も速い。高性能・低コスト・オープンウェイトという三拍子が揃ったモデルが登場したことで、セキュリティ研究者のあいだでは「誰がこのモデルを最初に実戦投入するか」という問いが浮上している。",
+          "link": "https://techfeed.io/entries/6b21c96801fd2761cd90c273?from=rss",
+          "publishedOn": "2026-12-15T23:12:40.704Z",
+          "wordCount": 7965,
+          "title": "DeepSeekの新モデルがハッキングベンチマークで首位、評価対象中の最安値も実現 — 攻撃者と防御者、どちらが先に使うか",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797376359/entries/glbk5iahe70k4pp2n4qq.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b21c95101fd2761cd90c22c?from=rss",
+          "author": null,
+          "description": "12月15日、IEEE Spectrumが「Tiny AI Models Turn 2G Phones Into Smart Companions」と題した記事を公開した。この記事では、わずか8MBのRAMで動く超小型AIモデルを2G携帯電話に搭載し、インターネット接続のない人々にAIを届けようとするスタートアップPMAOSの取り組みについて詳しく紹介されている。",
+          "link": "https://techfeed.io/entries/6b21c95101fd2761cd90c22c?from=rss",
+          "publishedOn": "2026-12-15T23:12:17.694Z",
+          "wordCount": 7964,
+          "title": "8MBのRAMでAIが動く — インターネットなしの34億人を狙う「超小型AIモデル」、2G携帯電話への搭載を目指すスタートアップの実態",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797376336/entries/hd6lg53iuudjxrtz9gly.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b21c93e01fd2761cd90c1f1?from=rss",
+          "author": null,
+          "description": "12月15日、Rohail Saleemが「Elon Musk Teases 1.8T-Parameter Looped Grok Model As Bill Ackman Says He \"Wouldn't Bet Against Elon On Any Aspect Of His Business\"」と題した記事を公開した。この記事では、Elon Muskが1.8兆パラメータのループ型Grokモデルを予告し、AI業界で注目が集まるループトランスフォーマーアーキテクチャへの参入を明言したことについて詳しく紹介されている。",
+          "link": "https://techfeed.io/entries/6b21c93e01fd2761cd90c1f1?from=rss",
+          "publishedOn": "2026-12-15T23:11:58.273Z",
+          "wordCount": 7992,
+          "title": "パラメータ数が少ないのに強い「ループ型」AIがトレンドに — MuskがGrokの1.8兆パラメータ版を予告、OpenAI・Anthropicも同アーキテクチャへ収斂しつつある",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797376317/entries/dcbyfteq8s5gybyyaav0.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b21c92401fd2761cd90c1c6?from=rss",
+          "author": null,
+          "description": "12月15日、Joseph Coxが「Apple Delaying AI Listening Features on Apple Watch After Backlash」と題した記事を公開した。AppleがApple Watch向けのAI常時聴取機能「Live Rewind」と「Siri Recap」を無期限延期した背景には、周囲の第三者の同意なく会話を捕捉できる仕様への批判があり、ニューハンプシャー州司法省が審査を開始するという事態にまで発展している。Cox氏自身がコーヒーショップで実施したテストでは、自分が関与していない他人の会話が丸ごとAIのサマリーに出力されたことが確認されており、今回の延期はその報道が直接の引き金となった。",
+          "link": "https://techfeed.io/entries/6b21c92401fd2761cd90c1c6?from=rss",
+          "publishedOn": "2026-12-15T23:11:32.029Z",
+          "wordCount": 7978,
+          "title": "Apple Watchの「常時周囲録音」機能が無期限延期 — 同意なき第三者の会話を捕捉できる仕様にプライバシー批判、ニューハンプシャー州司法省が調査開始",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797376290/entries/l1wjuqplvnx7tvbatua9.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b21c90201fd2761cd90c19e?from=rss",
+          "author": null,
+          "description": "12月15日、Ramish Zafarが「MIT Physicist Max Tegmark Says Dario Amodei's Softer AI Risk Estimates Reflect What His Lawyers Are Telling Him Not To Say & Not The True Picture」と題した記事を公開した。MITのマックス・テグマーク教授が、AnthropicのDario AmodeiによるAIリスクの楽観的な発言は法律顧問の助言によるものであり、本人の真の見解を反映していないと推測したことを報じている。Amodeiがかつて「10〜25%」と見積もっていた文明規模の壊滅リスクが、今や「10%未満」へと下方修正されているとすれば、変わったのは評価なのか、それとも発言の自由度なのか。テグマークの問いかけは、AI企業の公的コミュニケーションと法的リスク管理の構造的緊張を鋭く照らし出す。",
+          "link": "https://techfeed.io/entries/6b21c90201fd2761cd90c19e?from=rss",
+          "publishedOn": "2026-12-15T23:10:58.925Z",
+          "wordCount": 8000,
+          "title": "Anthropic CEOのAIリスク発言が3年で激変——MIT物理学者テグマークが「法的リスク管理による発言変化」と推測",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797376256/entries/xxvg8atncdfyi7tqgruk.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b21c8d801fd2761cd90c177?from=rss",
+          "author": null,
+          "description": "12月16日、Figmaが「Explore, Design, and Build With the Figma Plugin in ChatGPT」と題した記事を公開した。ChatGPT内でFigmaのデザイン機能を直接利用できる公式プラグインの提供開始について詳しく紹介している。",
+          "link": "https://techfeed.io/entries/6b21c8d801fd2761cd90c177?from=rss",
+          "publishedOn": "2026-12-15T23:10:16.626Z",
+          "wordCount": 7954,
+          "title": "ChatGPTのプロンプトがそのままFigmaのデザイン資産に — スライドやワイヤーフレームをチャット上で生成できる公式プラグインが登場",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797376214/entries/rw5spyfcyujsvaum0m6k.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b21c8ba01fd2761cd90c118?from=rss",
+          "author": null,
+          "description": "12月15日、Futurismが「Two Legendary AI Scientists Go Onstage and Demolish Sam Altman and Dario Amodei as Charlatans Who Have \"Grabbed\" the Tech and Warped It to Their Own Purposes」と題した記事を公開した。AI研究の重鎮2名がパリのカンファレンスで、Sam AltmanやDario Amodeiを「技術を私物化した詐欺師」と公然と批判した一幕を詳しく紹介している。",
+          "link": "https://techfeed.io/entries/6b21c8ba01fd2761cd90c118?from=rss",
+          "publishedOn": "2026-12-15T23:09:46.696Z",
+          "wordCount": 8014,
+          "title": "チューリング賞共同受賞者らがAltman・Amodeiを公開批判 — 「技術を掴み取り、私物化した人間たちだ」",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797376186/entries/ceqg41lciydawv7ircko.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b21c8a901fd2761cd90c0f4?from=rss",
+          "author": null,
+          "description": "12月14日、CBS Newsが「Anthropic's Amodei on how AI can help study and potentially cure disease」と題した記事を公開した。AnthropicのCEO Dario AmodeiがCBSの番組「60 Minutes」に出演し、AIを活用した医療研究・創薬への取り組みと展望を語った内容だ。Amodeiはインタビューの中で、「AIは疾患を治癒できる。AIは物質的な豊かさをもたらせる」と述べ、これが自身がAI分野に進んだ「原点の動機」だと語った。その言葉には、ビジネス上の目標だけでなく、個人的な経験に根ざした切実さがにじむ。彼が大学院に在学していた頃、父親が「現在であれば治癒可能な疾患」で亡くなった。当時利用できる治療法は限られていた。",
+          "link": "https://techfeed.io/entries/6b21c8a901fd2761cd90c0f4?from=rss",
+          "publishedOn": "2026-12-15T23:09:29.169Z",
+          "wordCount": 7955,
+          "title": "「AIは疾患を治癒できる」——Anthropic CEOが語る医療AI、希少疾患の研究から臨床試験を数ヶ月から数日に短縮まで",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797376167/entries/azllbz3dpfsgn2zhs5wo.png"
+        },
         {
           "id": "https://techfeed.io/categories/all/selections/daily/2026/12/15?from=rss",
           "author": null,
@@ -3566,6 +3666,266 @@
       "siteUrl": "https://b.hatena.ne.jp/hotentry/it",
       "articles": [
         {
+          "id": "https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/",
+          "author": null,
+          "description": "こんにちは、ぐるなびの江口です。 生成AIの業務利用を推進していく中で感じたのは、エンジニアの戦う場所が、コードの中から「組織の間」へと移りつつあるということです。 生成AIの登場で、技術的な疑問の多くはAIに聞けば解決するようになりました。技術ブログを書いても、読み手から「それはAIに聞けばわかる」と思...",
+          "link": "https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/",
+          "publishedOn": "2026-12-16T09:47:38.000Z",
+          "wordCount": 1312,
+          "title": "職種の境界が溶けたあと、エンジニアは何を軸に戦うか - ぐるなびをちょっと良くするエンジニアブログ",
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/76a2a7844abb507129adee02673a1a404ae0ff11/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fgnavi_developers%2F20261214%2F20261214154119.png"
+        },
+        {
+          "id": "https://forest.watch.impress.co.jp/docs/news/2165327.html",
+          "author": null,
+          "description": "米Googleは12月10日（現地時間）、「Google ドライブ」に保存されたHTML（.html）ファイルの取り扱いを大幅に強化する2つの新機能を発表した。Web版の「Google ドライブ」上でHTMLファイルをレンダリングされた状態で直接プレビューできる機能に加え、ワンクリックで「Google サイト」で新しいサイトの下書きとして開き、編集・公開できる機能が導入される。",
+          "link": "https://forest.watch.impress.co.jp/docs/news/2165327.html",
+          "publishedOn": "2026-12-16T07:25:01.000Z",
+          "wordCount": 5042,
+          "title": "「Google ドライブ」上のHTMLを直接プレビュー、「Google サイト」で編集・公開が可能に／",
+          "imageUrl": "https://forest.watch.impress.co.jp/img/wf/list/2165/327/googledrive.png"
+        },
+        {
+          "id": "https://japan.cnet.com/article/35256459/",
+          "author": null,
+          "description": "シャワーの湯を沸かすのに、どのみち電気も水も使う。ならば、その電気と水で人工知能（AI）も動かせないか。Superheatがテクノロジー展示会「CES 2027」で投げかけるのは、そんな問いだ。 筆者が「CES 2026」で目にした同社の製品は、ビットコイン採掘用コンピューターの排熱で湯を沸かす給湯器「Superheat H1」だ。同...",
+          "link": "https://japan.cnet.com/article/35256459/",
+          "publishedOn": "2026-12-16T07:20:03.000Z",
+          "wordCount": 3370,
+          "title": "自宅の給湯器が「AIデータセンター」に　GPUの排熱で湯を沸かす新モデルが登場",
+          "imageUrl": "https://japan.cnet.com/storage/2026/12/16/96b9e6101ba47a46348662d00d6da181/01-hero-three-quarter-black_1280x960.jpg"
+        },
+        {
+          "id": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738",
+          "author": null,
+          "description": "数式もろくに読めない人がLeanを使って何になるのか。最近、Leanを使ってみようという人にいきなり数学の入試を課すような風潮があるなと思っています。 よくSNSで目にする自称数学者の主張に、以下のようなものがあります。 LLMが書いた論理式を読んで、それが自分の意図した仕様と一致しているか判断できないのであれ...",
+          "link": "https://qiita.com/grandchildrice/items/d68fe6425f285f78b738",
+          "publishedOn": "2026-12-16T07:09:56.000Z",
+          "wordCount": 1097,
+          "title": "今すぐLeanを使ってください - Qiita",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYyNDM5OTUlMkY4MWZkNjAzNjQ4ZTcxNTc3NDM4NDM0ZWMxYjBhMGQzYTE0NDA0ODg1JTJGbGFyZ2UucG5nJTNGMTc5NjYwMjM0ND9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9ZTdlYmZjMjQ0ODgzMTAyODQwMWI2NmY3ZjEwMzA4MjQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D1b5a20c87497975552f3550651a19483?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU0JUJCJThBJUUzJTgxJTk5JUUzJTgxJTkwTGVhbiVFMyU4MiU5MiVFNCVCRCVCRiVFMyU4MSVBMyVFMyU4MSVBNiVFMyU4MSU4RiVFMyU4MSVBMCVFMyU4MSU5NSVFMyU4MSU4NCZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWEzM2U0ZDE4ZjVlNWYxZTg5MjA3NjBmODgwNmE3MmY0&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBncmFuZGNoaWxkcmljZSZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTUwYWNmYWUxMDU2YWU1NDA3NjAzYWI4NjNiODdlYTkw&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=f17d420112d6dc962d57643174d1fd9e"
+        },
+        {
+          "id": "https://togetter.com/li/2784581",
+          "author": null,
+          "description": "32ky（さに） @32ky393133 安井金比羅宮で「病気再発せず長く働けますように」と願ったら月80時間残業が常態化してしまったので「そういう長くじゃないです」を言いに行かないといけない 2026-12-16 00:29:50 安井金比羅宮 京都市東山区。悪縁を切り、良縁を結ぶ神社。由緒、年中行事の案内。 14 users 2188 www.yasui-k...",
+          "link": "https://togetter.com/li/2784581",
+          "publishedOn": "2026-12-16T05:56:53.000Z",
+          "wordCount": 652,
+          "title": "縁切り神社として知られる安井金比羅宮で「病気再発せず長く働けますように」と願ったら月80時間の残業が常態化、労働時間が長くなるとは…→AI並みのプロンプトが大事かも",
+          "imageUrl": "https://s.tgstc.com/ogp3/7820cc0e127bbfad280cb73f148e3fc5-1200x630.jpeg"
+        },
+        {
+          "id": "https://type.jp/et/feature/32323/",
+          "author": null,
+          "description": "転職・求人情報サイトのtype エンジニアtype スキル コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 NEW! 2026.12.16 スキル RubyまつもとゆきひろAI 人間がプログラミングを楽しむために『Ruby』を生み出した、まつもとゆきひろさん。 その彼が今、新たなRub...",
+          "link": "https://type.jp/et/feature/32323/",
+          "publishedOn": "2026-12-16T05:23:29.000Z",
+          "wordCount": 706,
+          "title": "コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type",
+          "imageUrl": "https://type.jp/et/feature/wp-content/uploads/2026/12/Matz_EXvibecoding.jpg"
+        },
+        {
+          "id": "https://internet.watch.impress.co.jp/docs/yajiuma/2165175.html",
+          "author": null,
+          "description": "GoogleやBingといった検索エンジンでAI要約の表示をブロックするブラウザー拡張機能が登場した。",
+          "link": "https://internet.watch.impress.co.jp/docs/yajiuma/2165175.html",
+          "publishedOn": "2026-12-16T04:56:05.000Z",
+          "wordCount": 4654,
+          "title": "電子フロンティア財団、GoogleやBingでAI要約をブロックするブラウザー拡張機能をリリース【やじうまWatch】",
+          "imageUrl": "https://internet.watch.impress.co.jp/img/iw/list/2165/175/yajiuma-watch_1.png"
+        },
+        {
+          "id": "https://togetter.com/li/2784546",
+          "author": null,
+          "description": "榊正宗🫛ずんだもん＆デルタもん発案者 @masamune_sakaki あのさ…この絵、1995年頃に大学の卒業制作で描いた絵なんだけど、これ一枚描くのに一ヶ月かかってるんよ。 あのね…エアブラシって使ったことない人には分からんと思うんだけど、色を変えるたびにいちいち洗わないといかんのよ。しかも、塗る場所をマスキングテー...",
+          "link": "https://togetter.com/li/2784546",
+          "publishedOn": "2026-12-16T04:54:05.000Z",
+          "wordCount": 682,
+          "title": "絵の世界では「エアブラシを使えるだけで一生食いっぱぐれない」と言われた時代があり、高給取りを目指して大勢の人が大金を払った→技術の発展で今や過去の話に",
+          "imageUrl": "https://s.tgstc.com/ogp3/9b4394b7159506de113da70a4ec41bf2-1200x630.jpeg"
+        },
+        {
+          "id": "https://www.docswell.com/s/nazo/KR8VY4-2026-12-14-130631",
+          "author": null,
+          "description": "この発表で持ち帰ってほしいこと 01 02 03 3層ループの境界を越境させない Inner‧Outer‧Metaの責務を成果物で切り分け、⾃律性と統制を両⽴する Botは責任領域で設計し「属Bot化」を避ける 業務知識はSkillsへ分離し、定型処理は⾮AIの⾃動化へ委ねる ⾃動マージはマージ後の品質保証とセットで広げる 条件ベースの安全...",
+          "link": "https://www.docswell.com/s/nazo/KR8VY4-2026-12-14-130631",
+          "publishedOn": "2026-12-16T04:35:48.000Z",
+          "wordCount": 992,
+          "title": "Devinを中心に構築するAI Botによるソフトウェアファクトリー | ドクセル",
+          "imageUrl": "https://bcdn.docswell.com/page/8EDGX283EG.jpg?width=480"
+        },
+        {
+          "id": "https://japan.cnet.com/article/35256445/",
+          "author": null,
+          "description": "Microsoftの元幹部Joe Belfiore氏は米国時間12月15日、息子のAlexander Belfiore氏と開発したAIチャットアプリ「Galileo」を発表した。「ChatGPT」「Gemini」「Claude」「Microsoft Copilot」に散らばった会話を取り込み、話題ごとに要点を1ページにまとめる。公式サイトで招待制ベータ版への参加申し込みを受け付けてい...",
+          "link": "https://japan.cnet.com/article/35256445/",
+          "publishedOn": "2026-12-16T03:57:00.000Z",
+          "wordCount": 3354,
+          "title": "ChatGPTやGeminiの会話をまとめて自動整理　元マイクロソフト幹部が「Galileo」発表",
+          "imageUrl": "https://japan.cnet.com/storage/2026/12/16/819658196c08b3ebe2221cc838d38ed3/knowledge-pages_1280x960.jpg"
+        },
+        {
+          "id": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
+          "author": null,
+          "description": "プログラミング未経験の税理士が、米AnthropicのAIコーディングツール「Claude Code」を使い、通帳や領収書から仕訳データを作るシステムを約1カ月で自作した。稼働後に待っていたのは、7月だけで変更履歴が81本に上る“保守地獄”だった――。 システムを開発したのは、鈴木税務経営事務所（名古屋市）の鈴木昌道代表。作成...",
+          "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
+          "publishedOn": "2026-12-16T03:27:51.000Z",
+          "wordCount": 1345,
+          "title": "プログラミング経験ゼロの税理士がAIで業務ツール自作　待っていたのは月100時間の“保守地獄”　……一体何が起きた？",
+          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/16/2000004051/10014808/2048"
+        },
+        {
+          "id": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+          "author": null,
+          "description": "2019年にスタートした本連載「Innovative Tech」は、世界中の幅広い分野から最先端の研究論文を独自視点で厳選、解説する。執筆は研究論文メディア「Seamless」（シームレス）を主宰し、日課として数多くの論文に目を通す山下氏が担当。イラストや漫画は、同メディア所属のアーティスト・おね氏が手掛けている。X：＠shi...",
+          "link": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+          "publishedOn": "2026-12-16T03:02:28.000Z",
+          "wordCount": 1388,
+          "title": "AIに実際に“起業”させてみた——7体のAIエージェントが実社会で会社経営　支出は1社平均80万円弱、利益は？",
+          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/16/2000003915/10014324/2048"
+        },
+        {
+          "id": "https://tech-blog.tabelog.com/entry/advent-calendar-20261216",
+          "author": null,
+          "description": "はじめに この記事は 食べログアドベントカレンダー2026 の16日目の記事です🎄 こんにちは。食べログカンパニー 開発本部 技術部 マイクロサービスチームの栗山 a.k.a. @weakboson です。 呪術廻戦には、初対面の相手との思い出が突然よみがえる「存在しない記憶」という有名な場面があります。これを AI で起こしたい、...",
+          "link": "https://tech-blog.tabelog.com/entry/advent-calendar-20261216",
+          "publishedOn": "2026-12-16T02:42:41.000Z",
+          "wordCount": 1301,
+          "title": "阿頼耶識MCPで君のAIに「存在しない記憶」を叩き込め！ - Tabelog Tech Blog",
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/47543c587bc8ce778f1665007ee6ca30af3799d2/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftabelog_tech_blog%2F20261215%2F20261215104233.png"
+        },
+        {
+          "id": "https://tech.speee.jp/entry/engineer-in-marketing-field",
+          "author": null,
+          "description": "※この記事は、2026 Speee Advent Calendar17日目の記事です。 昨日の記事はこちら はじめに こんにちは、リフォーム・リペア事業本部でエンジニアをしている橋本です。リフォームを考えている人とリフォーム会社をつなぐ「ヌリカエ」というサービスを担当しています。この記事は、エンジニアを目指しつつ、事業側の仕事...",
+          "link": "https://tech.speee.jp/entry/engineer-in-marketing-field",
+          "publishedOn": "2026-12-16T02:33:57.000Z",
+          "wordCount": 638,
+          "title": "エンジニアがマーケティング領域に深く入り込んで気づいた、本当の課題 - Speee DEVELOPER BLOG",
+          "imageUrl": "https://ogimage.blog.st-hatena.com/6653586347153657344/14729835035348568984/1797388202"
+        },
+        {
+          "id": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+          "author": null,
+          "description": "AIがユーザーに代わってPCを操作する機能は、米OpenAIや米Anthropicも提供している。OpenAIは12月14日に音声やテキストでMacをリアルタイムに操作できる「Skydive」を発表したばかりだ。Anthropicも3月から「Claude Cowork」などでPC操作機能を提供しているが、いずれも有料プラン向けだ。Googleは無料化で利用者層の拡...",
+          "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+          "publishedOn": "2026-12-16T02:28:08.000Z",
+          "wordCount": 1316,
+          "title": "Google、Mac版「Gemini」のPC操作自動化機能「computer use」を日本でも無料提供開始",
+          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/16/2000004070/10014881/2048"
+        },
+        {
+          "id": "https://tech.andpad.co.jp/entry/2026/12/16/100000",
+          "author": null,
+          "description": "こんにちは。セキュリティグループの小野寺です。 GitHub Actions workflow lockfile が2026年10月28日に GA となりました。GitHub Actions のセキュリティロードマップ が公開されたときから期待して待っていた方も多いのではないでしょうか。 blog.github.com アンドパッドでは GA から数日後には GitHub Organization...",
+          "link": "https://tech.andpad.co.jp/entry/2026/12/16/100000",
+          "publishedOn": "2026-12-16T02:20:15.000Z",
+          "wordCount": 1584,
+          "title": "GitHub Actions workflow lockfile を全リポジトリへ一括導入し、Require lockfile ポリシーの適用を進めて見えたこと - ANDPAD Tech Blog",
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/3f53e3821fdc08f6d458a739799ef90664c74903/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsezemi%2F20261215%2F20261215150625.jpg"
+        },
+        {
+          "id": "https://levtech.jp/media/detail_994/",
+          "author": null,
+          "description": "AIコーディングエージェントの普及により、コードを書く主体は人間からAIへと移りつつあります。実装をAIに任せ、人間は指示やレビューを担う。そんな開発スタイルが広がっているのです。 開発の進め方がこれほど変わるならば、「良い設計」のあり方もまた、AI時代に合わせて変わるのでしょうか。それとも従来の設計手法...",
+          "link": "https://levtech.jp/media/detail_994/",
+          "publishedOn": "2026-12-16T01:41:47.000Z",
+          "wordCount": 33663,
+          "title": "ミノ駆動氏が提唱する「目的駆動設計」。AIに「SOLID原則で」と指示してもコードは良くならない理由 - レバテックLAB",
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/41d5a870d79eeeae5ca26cdba1580dd646c01ce3/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fl%2Flevtech_lab%2F20261214%2F20261214183412.png"
+        },
+        {
+          "id": "https://pc.watch.impress.co.jp/docs/news/2165136.html",
+          "author": null,
+          "description": "Metaは12月15日(米国時間)、AIエージェント「Muse」のWindows版を公開した。Microsoft Storeから無償でダウンロードできる。",
+          "link": "https://pc.watch.impress.co.jp/docs/news/2165136.html",
+          "publishedOn": "2026-12-16T01:39:02.000Z",
+          "wordCount": 5905,
+          "title": "ついに「Muse」がWindows上陸。PCの操作まで任せられる",
+          "imageUrl": "https://pc.watch.impress.co.jp/img/pcw/list/2165/136/1.png"
+        },
+        {
+          "id": "https://forest.watch.impress.co.jp/docs/news/2165145.html",
+          "author": null,
+          "description": "米Metaは12月15日（現地時間）、パーソナルAIエージェント「Muse」のWindowsアプリを発表した。現在、「Microsoft Store」から無償でダウンロードできる。",
+          "link": "https://forest.watch.impress.co.jp/docs/news/2165145.html",
+          "publishedOn": "2026-12-16T01:21:35.000Z",
+          "wordCount": 4999,
+          "title": "Metaのパーソナルエージェント「Muse」にWindowsアプリ、無償でダウンロード可能／PC操作やファイルへのアクセス、音声入力にも対応",
+          "imageUrl": "https://forest.watch.impress.co.jp/img/wf/list/2165/145/image_top.png"
+        },
+        {
+          "id": "https://qiita.com/legokichi/items/75bfff15b3b8e565f17a",
+          "author": null,
+          "description": "Deleted articles cannot be recovered. Draft of this article would be also deleted. Are you sure you want to delete this article? ※この記事は100%人間の手によるオーガニックな書き下ろし記事です ※この記事は muse ヘビーユーザ向けです 2026年12月現在の Muse の活用状況 今年は AI エージェント激動の１年だ...",
+          "link": "https://qiita.com/legokichi/items/75bfff15b3b8e565f17a",
+          "publishedOn": "2026-12-16T01:17:37.000Z",
+          "wordCount": 2915,
+          "title": "2026年12月現在の Muse の活用状況 - Qiita",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFtYXpvbmF3cy5jb20lMkYwJTJGMTM0ODQlMkZwcm9maWxlLWltYWdlcyUyRjE1MzA4NzIzNTg_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPTljYjZkYjY4MmUyZmU1OTdkMjM4YmE2ODdmMDJhYzNi%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D457b3aef6c15c4510abeccb393151e5b?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9MjAyNiVFNSVCOSVCNDEyJUU2JTlDJTg4JUU3JThGJUJFJUU1JTlDJUE4JUUzJTgxJUFFJTIwTXVzZSUyMCVFMyU4MSVBRSVFNiVCNCVCQiVFNyU5NCVBOCVFNyU4QSVCNiVFNiVCMyU4MSZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTIzMGE3MWE0NGM5NGM0YWFmM2UxNDRjZjdiMjdjMmQw&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBsZWdva2ljaGkmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz02NTdjNTk5ZDk2NTgyNTcxMjQwMjU5YTdlYzg2ZjYwZg&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=76da0f74b3ff8393bd63d1c1a9784d59"
+        },
+        {
+          "id": "https://developers.gmo.jp/technology/89970/",
+          "author": null,
+          "description": "こんにちは。GMOプライム・ストラテジーの相原です。 GMOインターネットグループのエキスパートは、特定の専門分野の第一人者としてグループに認定され、情報発信やイベントの開催などの技術広報活動に取り組んでいるメンバーです。エキスパートは隔週で「エキスパート定例」を開いていて、メンバーが持ち回りでテーマを...",
+          "link": "https://developers.gmo.jp/technology/89970/",
+          "publishedOn": "2026-12-16T01:13:04.000Z",
+          "wordCount": null,
+          "title": "【エキスパート座談会 #5】技術広報として、セキュリティにどう向き合い、どう発信するか / 開発者向けブログ・イベント | GMO Developers",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.nikkei.com/article/DGXZQOUC013AG0R01C26A2000000/",
+          "author": null,
+          "description": "IT（情報技術）業界では今、多くの企業が「人手不足」にあえいでいる。しかしその一方で、一部の企業では販売不振による「人余り」も起こっている。これまでのように多重下請けによって業界全体に案件が波及していく構造が、必ずしも成立しなくなってきたことを示唆している。人手不足と人余りの相反する現象を引き起こ...",
+          "link": "https://www.nikkei.com/article/DGXZQOUC013AG0R01C26A2000000/",
+          "publishedOn": "2026-12-16T01:00:51.000Z",
+          "wordCount": 303,
+          "title": "IT業界で進む淘汰、大手堅調の裏で倒産最多　AIが下請け構造変える - 日本経済新聞",
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3960762001122026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&w=1200&s=d552edd961dd7b5fa8fa08d29ec2fbe4"
+        },
+        {
+          "id": "https://av.watch.impress.co.jp/docs/series/zooma/2165050.html",
+          "author": null,
+          "description": "今年10月にパナソニックのBDレコーダーであるディーガ「DMR-2X610」をレビューしたが、HDDに録画するだけでなく、Microsoft OneDriveやGoogleドライブといったクラウドに録画できるのが特徴だった。",
+          "link": "https://av.watch.impress.co.jp/docs/series/zooma/2165050.html",
+          "publishedOn": "2026-12-16T00:36:57.000Z",
+          "wordCount": 4759,
+          "title": "3万円台で買える認定クラウド録画の第1号、ピクセラPoiTele 「XIT-3000WP」【小寺信良の週刊 Electric Zooma!】",
+          "imageUrl": "https://av.watch.impress.co.jp/img/avw/list/2165/050/DSC02619.jpg"
+        },
+        {
+          "id": "https://www.asahi.com/articles/ASVDH2T34VDHSFVU2DYM.html",
+          "author": null,
+          "description": "数学の超難問「ABC予想」を人工知能（AI）を使って証明したと発表していた米アンソロピックの数学者らの証明コードが公開された。検証した別の数学者が15日（日本時間）までに、証明は論理的に正しいと公表…",
+          "link": "https://www.asahi.com/articles/ASVDH2T34VDHSFVU2DYM.html",
+          "publishedOn": "2026-12-15T23:07:29.000Z",
+          "wordCount": 771,
+          "title": "ABC予想、AIの証明の正しさ確認　オープンAIは望月理論使わず：朝日新聞",
+          "imageUrl": "https://imgopt.asahi.com/ogp/AS20261215003469_comm.jpg"
+        },
+        {
+          "id": "https://www.techno-edge.net/article/2026/12/16/6029.html",
+          "author": null,
+          "description": "この1週間の気になる生成AI技術・研究をいくつかピックアップして解説する「生成AIウィークリー」。今回は第171回です。 クイズや暗記はなし、ルールを攻略するうちに身に付く、学びたい知識をAIがブラウザゲームに変換する「Game-Anything」や、AIコーディングエージェントのハーネスがコストと成功率に与える影響を調...",
+          "link": "https://www.techno-edge.net/article/2026/12/16/6029.html",
+          "publishedOn": "2026-12-15T22:50:44.000Z",
+          "wordCount": 1391,
+          "title": "家庭用PCで動く“Suno v6超え”の無料音楽生成AI「ACE Music v1 Flash」、学びたい知識をクイズや暗記ではなくルールを攻略するうちに身に付くブラウザゲームに変換するAI「Game-Anything」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge",
+          "imageUrl": "https://www.techno-edge.net/imgs/ogp_f/36880.jpg"
+        },
+        {
+          "id": "https://qiita.com/stella44/items/e477bcd2042477273b66",
+          "author": null,
+          "description": "突拍子もないタイトルにたどり着いた元となった計算式がこれ。 日本人は労働生産性が低いと言われている昨今、本当にそうなの？と調べたことがきっかけでした。 出典：公益財団法人 日本生産性本部「労働生産性の国際比較 2025（概要版PDF）」 ふざけたタイトル、内容ですが、最後までお読みいただけると嬉しいです。 日...",
+          "link": "https://qiita.com/stella44/items/e477bcd2042477273b66",
+          "publishedOn": "2026-12-15T17:46:17.000Z",
+          "wordCount": 825,
+          "title": "確信した。「日本人はAIに対する考え方を間違えている」 - Qiita",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY0NTQxNzMyJTJGYmVkMWY4MjY4NTgyYTVjMjY2MWNhYmUzY2Q1YzI0NGIxYjI0OTMyZCUyRnhfbGFyZ2UucG5nJTNGMTc5NjE3NTI4NT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9MmNkYTQwMjAzZjZhZDNhYzYwNjBjNGE3NmFiYTMwM2Q%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkY1NTE0NGQ2MDQzNTE3ODUzZmIxNDBlYmU1ZGYyMzZkMGFhMzM5NzMxJTJGb3JpZ2luYWwuanBnJTNGMTc4MjExNDE0NT9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz04NTViZTU3MGRlYjYwNzYyYjAxMjBhYThmMDFkODIyNQ%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D978d6484bbb35e478830fde79fa3157f?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU3JUEyJUJBJUU0JUJGJUExJUUzJTgxJTk3JUUzJTgxJTlGJUUzJTgwJTgyJUUzJTgwJThDJUU2JTk3JUE1JUU2JTlDJUFDJUU0JUJBJUJBJUUzJTgxJUFGQUklRTMlODElQUIlRTUlQUYlQkUlRTMlODElOTklRTMlODIlOEIlRTglODAlODMlRTMlODElODglRTYlOTYlQjklRTMlODIlOTIlRTklOTYlOTMlRTklODElOTUlRTMlODElODglRTMlODElQTYlRTMlODElODQlRTMlODIlOEIlRTMlODAlOEQmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1hMzg4OWIzMTYyNTE1YTgyYjAyZDcxNjExN2QyOGJjOA&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzdGVsbGE0NCZ0eHQtY29sb3I9JTIzM0EzQzNDJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTg1ZGQ5ZTQ4NjMyNzg1MjQxYjVjNzFmZTU4NmU1ZWFi&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=5qCq5byP5Lya56S-56ys5LiA44Kz44Oz44OU44Ol44O844K_44Oq44K944O844K5&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%233A3C3C&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=0d73ac7f4291df379750ee905aec312f"
+        },
+        {
           "id": "https://www.cannorin.net/blog/2026-12-16-lean",
           "author": null,
           "description": "Mathematics is now a subfield of computer science. — Pedro Domingos (@pmddomingos) November 21, 2026 大学時代に ε-δ 論法に挫折し，暗記でなんとか試験を乗り越えて全て忘れ，今に至るまで過ごしていますか？ そんな自分でも，コーディング LLM に Lean で書いてもらえば大丈夫！ ソフトウェアの仕様も，法律の条...",
@@ -3676,6 +4036,16 @@
           "imageUrl": "https://forest.watch.impress.co.jp/img/wf/list/2164/939/image_top.png"
         },
         {
+          "id": "https://speakerdeck.com/kintotechdev/sonnet-de-seika-o-dasu-sekkei-to-jissen",
+          "author": null,
+          "description": "AI Engineering Summit Tokyo 2026 Winter Sonnetで成果を出す 設計と実践 既定モデル移行で見えた 品質とコストの関係 2026.12.14 KINTOテクノロジーズ株式会社 Principal Generative AI Engineer 森田 和明 自己紹介 KINTOテクノロジーズ株式会社 コーポレートIT部 AIファーストG Principal Generative AI Engineer 森...",
+          "link": "https://speakerdeck.com/kintotechdev/sonnet-de-seika-o-dasu-sekkei-to-jissen",
+          "publishedOn": "2026-12-15T08:16:52.000Z",
+          "wordCount": 1235,
+          "title": "Sonnetで成果を出す設計と実践",
+          "imageUrl": "https://files.speakerdeck.com/presentations/60b09fec06154c3d9c5e1b8d0c92a056/slide_0.jpg?41758218"
+        },
+        {
           "id": "https://jij-inc.github.io/study-proglang-202611/",
           "author": null,
           "description": "プログラミング言語の形式的意味論 集中講義 Winskel『プログラミング言語の形式的意味論入門』＋ TaPL（8〜9.3章） JIJ の社内勉強会（2026年11月、2日間）で使ったスライドです。ページの下に挙げた 2 冊を教科書として、石井と Kory で分担して講義しました。 1日目 範囲内容担当スライド",
@@ -3724,6 +4094,16 @@
           "wordCount": 4175,
           "title": "SuicaとPASMO、27年3月13日に「新しい改札システム」に移行　サーバー型",
           "imageUrl": "https://www.watch.impress.co.jp/img/ipw/list/2164/934/suipas1.jpg"
+        },
+        {
+          "id": "https://qiita.com/john-Q/items/819c3c343439caf19cc0",
+          "author": null,
+          "description": "はじめに こんにちは、「拳で」と申します！ 本記事は NRI xPalette Advent Calendar 2026 の15日目の記事です。 12月の頭に、MetaのパーソナルAIエージェント「Muse」をセットアップしました。 触ってみると、中身はLinuxのVMとMarkdownファイル。 Claude Codeの各種設定やプロンプトをいじる感覚で、どんどん手を入れ...",
+          "link": "https://qiita.com/john-Q/items/819c3c343439caf19cc0",
+          "publishedOn": "2026-12-15T07:10:20.000Z",
+          "wordCount": 6750,
+          "title": "私生活はMuseに賭けろ 〜AIに「企業システムみたいに統治しようとする人」と言われた設定集〜 - Qiita",
+          "imageUrl": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkY2NzE0OTAlMkYzZmVhODBhZjgzYTA4NmNlMmE1NjhiODNlNGQ5Njg5ZGZiZTViOWZiJTJGeF9sYXJnZS5wbmclM0YxNTk0Mzc1Nzg4P2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz1lNTFmNTZlZDIwODljNGMyODU4ZjFhMzUyM2RjZTY5MA%26blend-x%3D120%26blend-y%3D462%26blend-w%3D90%26blend-h%3D90%26blend-mode%3Dnormal%26mark64%3DaHR0cHM6Ly9xaWl0YS1vcmdhbml6YXRpb24taW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1vcmdhbml6YXRpb24taW1hZ2UlMkY0M2Q5ZDBkOWYwNWM3ZDg4ZTk0OGQ2YjU0ZjdiMDcyNjg2MzM2MDg3JTJGb3JpZ2luYWwuanBnJTNGMTcyMDQwNzIxND9peGxpYj1yYi00LjEuMSZ3PTQ0Jmg9NDQmZml0PWNyb3AmbWFzaz1jb3JuZXJzJmNvcm5lci1yYWRpdXM9OCZiZz1GRkZGRkYmYm9yZGVyPTIlMkNGRkZGRkYmZm09cG5nMzImcz02MGM5YjEyZGUwOWI2MWYyMTAwYmM3N2JhZjkzYzQ2MA%26mark-x%3D186%26mark-y%3D515%26mark-w%3D40%26mark-h%3D40%26s%3D437b3f8842c10d8cc840e13aacc32bb5?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU3JUE3JTgxJUU3JTk0JTlGJUU2JUI0JUJCJUUzJTgxJUFGTXVzZSVFMyU4MSVBQiVFOCVCMyVBRCVFMyU4MSU5MSVFMyU4MiU4RCUyMCVFMyU4MCU5Q0FJJUUzJTgxJUFCJUUzJTgwJThDJUU0JUJDJTgxJUU2JUE1JUFEJUUzJTgyJUI3JUUzJTgyJUI5JUUzJTgzJTg2JUUzJTgzJUEwJUUzJTgxJUJGJUUzJTgxJTlGJUUzJTgxJTg0JUUzJTgxJUFCJUU3JUI1JUIxJUU2JUIyJUJCJUUzJTgxJTk3JUUzJTgyJTg4JUUzJTgxJTg2JUUzJTgxJUE4JUUzJTgxJTk5JUUzJTgyJThCJUU0JUJBJUJBJUUzJTgwJThEJUUzJTgxJUE4JUU4JUE4JTgwJUUzJTgyJThGJUUzJTgyJThDJUUzJTgxJTlGJUU4JUE4JUFEJUU1JUFFJTlBJUU5JTlCJTg2JUUzJTgwJTlDJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ZDE3NTUxOTE1ZTgxNjQ5ZDM2OWQ0ZDc3ZTIzMTJlMzM&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBqb2huLVEmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz01NTA4YmU2MGMwY2IzMzI5MDExMzBmZDU5OTY4YzZkOA&blend-x=242&blend-y=454&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&txt64=5qCq5byP5Lya56S-6YeO5p2R57eP5ZCI56CU56m25omA&txt-x=242&txt-y=539&txt-width=838&txt-clip=end%2Cellipsis&txt-color=%233A3C3C&txt-font=Hiragino%20Sans%20W6&txt-size=28&s=ad3e0931511af63b4aa52179493ee57c"
         },
         {
           "id": "https://japan.cnet.com/article/35256378/",
@@ -7384,6 +7764,16 @@
           "wordCount": 4795,
           "title": "新開発のイメージセンサーを採用した「FUJIFILM X-T6」　AFに「距離マップ」を搭載　新フィルムシミュレーションも",
           "imageUrl": "https://dc.watch.impress.co.jp/img/dcw/list/2161/362/01.jpg"
+        },
+        {
+          "id": "https://speakerdeck.com/recruitengineers/advancing-ai-japan-2026_seki",
+          "author": null,
+          "description": "2026/12/1に、AMD Advancing AI Japan 2026​で発表した関の資料になります。",
+          "link": "https://speakerdeck.com/recruitengineers/advancing-ai-japan-2026_seki",
+          "publishedOn": "2026-12-02T10:38:56.000Z",
+          "wordCount": 608,
+          "title": "リクルートのプロダクト開発を支える​ Agentic AI基盤​",
+          "imageUrl": "https://files.speakerdeck.com/presentations/b43dcb4149e549f8a33f909ca04471f1/slide_0.jpg?41599425"
         },
         {
           "id": "https://www.jnsa.org/result/isms/2026/index.html",
@@ -11614,176 +12004,6 @@
           "wordCount": 4454,
           "title": "Google マップ「マップに相談」4つの新機能展開",
           "imageUrl": "https://jetstream.blog/wp-content/uploads/2026/11/Google-Maps-2.jpg"
-        },
-        {
-          "id": "https://www.itmedia.co.jp/news/article/2611/17/2000003245/",
-          "author": null,
-          "description": "米Microsoftは11月15日（現地時間）、12日に発生したMicrosoft 365の大規模障害について、暫定的なインシデントレポートを公表した。7月に適用した修正に潜んでいた不具合が、サーバの負荷増加と処理能力の低下によって表面化し、障害が世界規模に連鎖したという。 Copilot、AIエージェント、プラットフォーム担当エグゼ...",
-          "link": "https://www.itmedia.co.jp/news/article/2611/17/2000003245/",
-          "publishedOn": "2026-11-16T22:24:29.000Z",
-          "wordCount": 1321,
-          "title": "「Microsoft 365」大規模障害、7月の修正で混入した不具合が原因　負荷増と容量減が重なり世界に波及",
-          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2611/17/2000003245/10012275/2048"
-        },
-        {
-          "id": "https://piyolog.hatenadiary.jp/entry/2026/11/17/030254",
-          "author": null,
-          "description": "2026年11月16日、スーパーコンピューター「富岳」が外部から不正アクセスを受けたことが明らかになりました。理化学研究所は同日に公表し、利用者には前日にメールで通知しています。ここでは関連する情報をまとめます。 公開ダッシュボードから内部システム侵入 理研が運用する富岳の運用系システムに、外部の第三者が1...",
-          "link": "https://piyolog.hatenadiary.jp/entry/2026/11/17/030254",
-          "publishedOn": "2026-11-16T21:42:53.000Z",
-          "wordCount": 953,
-          "title": "スーパーコンピューター「富岳」への不正アクセスについてまとめてみた - piyolog",
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/e0961b0d66f8e50f0e29ca1b10c5bc71e95d7575/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpiyokango%2F20261117%2F20261117092350.png"
-        },
-        {
-          "id": "https://www.publickey1.jp/blog/26/nodejsnpmwebopenvessel.html",
-          "author": null,
-          "description": "神戸ソフトは、Webブラウザ上でNode.jsとパッケージマネージャのnpm、AstroなどのNode.jsに対応したフレームワークなどが実行できる「OpenVessel」をオープンソースで公開しました。 OpenVesselは、Webブラウザ上にインメモリのファイルシステム、プロセス、シグナル、パイプ、シェルなどのNode.jsを動かすための最小限...",
-          "link": "https://www.publickey1.jp/blog/26/nodejsnpmwebopenvessel.html",
-          "publishedOn": "2026-11-16T19:25:09.000Z",
-          "wordCount": 1418,
-          "title": "Node.jsとnpmをWebブラウザ上で実行可能にする「OpenVessel」、神戸ソフトがオープンソースで公開",
-          "imageUrl": "https://www.publickey1.jp/2026/openvessel-oss01.png"
-        },
-        {
-          "id": "https://www.publickey1.jp/blog/26/vmhyperlight-unikraft.html",
-          "author": null,
-          "description": "Cloud Native Computing Foundationは、Linuxアプリケーションを再コンパイルや再ビルドすることなくそのまま、Unikernelのような軽量かつセキュアな実行環境で仮想マシンによる堅牢な隔離環境で実行できるMicroVMを実現する「Hyperlight-Unikraft」を発表しました。 Hyperlight-Unikraftはその名称が示す通り、軽量な仮...",
-          "link": "https://www.publickey1.jp/blog/26/vmhyperlight-unikraft.html",
-          "publishedOn": "2026-11-16T19:05:37.000Z",
-          "wordCount": 1433,
-          "title": "軽量なマイクロVMでネイティブよりアプリを高速起動できる「Hyperlight-Unikraft」登場",
-          "imageUrl": "https://www.publickey1.jp/2026/hyperlightunikraft-ann01.png"
-        },
-        {
-          "id": "https://vdata.nikkei.com/newsgraphics/location-data-leaks-route/",
-          "author": null,
-          "description": "個人のプライバシーに深く関わるスマートフォンの位置情報。日本国内のデータが「商品」として海外市場に流れている。アプリの裏側で起きる不透明な流出ルートに迫った。",
-          "link": "https://vdata.nikkei.com/newsgraphics/location-data-leaks-route/",
-          "publishedOn": "2026-11-16T18:59:13.000Z",
-          "wordCount": 472,
-          "title": "位置情報「流出」のルート　売買されるあなたの居場所",
-          "imageUrl": "https://vdata.nikkei.com/newsgraphics/location-data-leaks-route/img/OGimage.jpg?484766"
-        },
-        {
-          "id": "https://www.nikkei.com/article/DGXZQOUC0451P0U6A101C2000000/",
-          "author": null,
-          "description": "電子商取引（EC）サイト「アマゾン」上で古書の大量注文が発生している事案で、これらの取引にフランス企業や人材派遣大手のグロップ（岡山市）の物流センターが関わっていることが判明した。日経ビジネスがアマゾンのデータを解析した調査では、2026年は過去2年と比べて古書の在庫切れタイトル数が13万件増加しているこ...",
-          "link": "https://www.nikkei.com/article/DGXZQOUC0451P0U6A101C2000000/",
-          "publishedOn": "2026-11-16T17:06:21.000Z",
-          "wordCount": 307,
-          "title": "AI学習用途で古書大量注文か　Amazonでの在庫切れ、26年4月以降急増 - 日本経済新聞",
-          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3826017004112026000000-1.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.77&fp-y=0.52&h=630&w=1200&s=8b007e538786cc81f24ea3d9cd1176b3"
-        },
-        {
-          "id": "https://www.riken.jp/pr/news/2026/20261116_2/index.html",
-          "author": null,
-          "description": "概要 理化学研究所（理研）計算科学研究センターが運用するスーパーコンピュータ「富岳」[1]の運用系システムに対し、11月12日に外部の第三者による不正アクセスがあったことを、11月13日に確認しました。 調査の結果、「富岳」の利用者のホームディレクトリに保存されていたファイルの一部と、利用者の認証システムに登...",
-          "link": "https://www.riken.jp/pr/news/2026/20261116_2/index.html",
-          "publishedOn": "2026-11-16T15:23:40.000Z",
-          "wordCount": 283,
-          "title": "スーパーコンピュータ「富岳」および「理究（りきゅう）」への不正アクセスによる個人情報漏えいの可能性について | 理化学研究所",
-          "imageUrl": null
-        },
-        {
-          "id": "https://zenn.dev/gatechnologies/articles/8bdea59269eb10",
-          "author": null,
-          "description": "図にはありませんが、Issue単位の小さな改修のテスト設計を行うenhance-qaと、Skillを使うための環境を整えるenv-setupを合わせて、合計12個のSkillを実装しています。 個々のSkillの詳しい説明は割愛します。 2. 成果物をMarkdownにしてGitHubに集めた 当初は、計画書はConfluence、テストケースや実行結果はスプレッド...",
-          "link": "https://zenn.dev/gatechnologies/articles/8bdea59269eb10",
-          "publishedOn": "2026-11-16T15:11:21.000Z",
-          "wordCount": 1100,
-          "title": "QA生産性を爆上げさせるためのQA AIプラットフォーム構築",
-          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--p05LMGQN--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:QA%25E7%2594%259F%25E7%2594%25A3%25E6%2580%25A7%25E3%2582%2592%25E7%2588%2586%25E4%25B8%258A%25E3%2581%2592%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%25E3%2581%259F%25E3%2582%2581%25E3%2581%25AEQA%2520AI%25E3%2583%2597%25E3%2583%25A9%25E3%2583%2583%25E3%2583%2588%25E3%2583%2595%25E3%2582%25A9%25E3%2583%25BC%25E3%2583%25A0%25E6%25A7%258B%25E7%25AF%2589%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:akki%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzA1OTcyZGY4ODAuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%25A0%25AA%25E5%25BC%258F%25E4%25BC%259A%25E7%25A4%25BEGA%2520technologies%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzMwNmEwY2EyM2YuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-        },
-        {
-          "id": "https://www.itmedia.co.jp/news/article/2611/16/2000003244/",
-          "author": null,
-          "description": "米GoogleのGoogle Threat Intelligence Group（GTIG）は11月16日（現地時間）、攻撃者によるAIの悪用状況をまとめた四半期レポート「GTIG AI Threat Tracker」の2026年第4四半期版を公開した。攻撃者がAIに手作業で指示を出す段階を越えて、複数のAIエージェントを組み合わせて攻撃を自律的に進める段階に移りつつあると...",
-          "link": "https://www.itmedia.co.jp/news/article/2611/16/2000003244/",
-          "publishedOn": "2026-11-16T14:22:24.000Z",
-          "wordCount": 1316,
-          "title": "Google、人間の関与なしに脆弱性を見つけて悪用するAIフレームワークを初めて観測　GTIGのAI脅威レポート",
-          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2611/16/2000003244/10012270/2048"
-        },
-        {
-          "id": "https://note.com/shin_yoshimura/n/n2e2873a61087",
-          "author": null,
-          "description": "この文章、AIっぽいからすごくいやだ。 見出しで区切って、言い回しもきれいに整えてくれた文章。間違ったことは何も書いていない。でも読んだ瞬間に「これ自分の文章じゃないな」と分かってしまうんですよね。 AIで文章を書いている人なら同じような経験があるかと思います。「〜です」の連続を崩して「いかがでしょう...",
-          "link": "https://note.com/shin_yoshimura/n/n2e2873a61087",
-          "publishedOn": "2026-11-16T13:42:28.000Z",
-          "wordCount": 755,
-          "title": "語尾を直しても抜けないAIっぽさ。本当に変えるべきは文章の「骨格」でした。｜吉村伸一｜構造で伝える人",
-          "imageUrl": "https://assets.st-note.com/production/uploads/images/336660170/rectangle_large_type_2_db75d57d3da8b7e5c916c1602d9899a1.png?fit=bounds&quality=85&width=1280"
-        },
-        {
-          "id": "https://kei-1010.hatenablog.com/entry/2026/11/16/120828",
-          "author": null,
-          "description": "AI脅威論を唱えている奴は現実が見えてないとしか思えない。 世間ではいまだに「2030年までには人間抜きでAIが次世代AIを作り始め、2040年には半導体工場から発電所までAIが勝手に回してシンギュラリティが起き人類滅亡」みたいな脅威論を本気で信じている連中がいる。 結論から言うと、人間を一切介さない「完全自律の...",
-          "link": "https://kei-1010.hatenablog.com/entry/2026/11/16/120828",
-          "publishedOn": "2026-11-16T12:26:07.000Z",
-          "wordCount": 651,
-          "title": "AIバブル崩壊間近な現状、AIが人類を滅ぼせるわけねーだろ - サッとぶ",
-          "imageUrl": "https://ogimage.blog.st-hatena.com/12921228815715694774/14729835035339126828/1794886329"
-        },
-        {
-          "id": "https://www.yasuhisay.info/entry/2026/11/16/205648",
-          "author": null,
-          "description": "前提: 卓球の推し活を裏側で支えるData Vault 導入のモチベーション 1: 選手の同定や名寄せをどうするか? 2: 関係性の変化をどう扱うか? 3: 属性の変化をどう扱うか? まとめ: データ統合やデータ分析に頻出の課題に向き合う道具としてのData Vault Data Vaultの構成要素 エンティティとそれを識別するキーを記録する: Hu...",
-          "link": "https://www.yasuhisay.info/entry/2026/11/16/205648",
-          "publishedOn": "2026-11-16T12:12:03.000Z",
-          "wordCount": 4342,
-          "title": "推し活サイトで学ぶData Vault入門 - yasuhisa's blog",
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/41aee673de97b3e1ec999d8379df0dd2565b5337/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsyou6162%2F20261112%2F20261112002049_original.png"
-        },
-        {
-          "id": "https://gigazine.net/news/20261116-claude-codex-controll-jeep/",
-          "author": null,
-          "description": "排ガス規制に適合させるため、Claude CodeとOpenAI Codexで車を修理したという人が詳細を報告しました。 Claude reverse engineered my 32-year-old Jeep. Then it started controlling it. - YouTube 報告者はアプリ開発者のムハンマド・ズラリ氏。1994年式ジープ・チェロキーがカリフォルニア州の排ガス検査で不合格と...",
-          "link": "https://gigazine.net/news/20261116-claude-codex-controll-jeep/",
-          "publishedOn": "2026-11-16T12:10:35.000Z",
-          "wordCount": 4329,
-          "title": "ClaudeとCodexで32年落ちのジープをリバースエンジニアリングして修理",
-          "imageUrl": "https://i.gzn.jp/img/2026/11/16/claude-codex-controll-jeep/00.png"
-        },
-        {
-          "id": "https://www.gamespark.jp/article/2026/11/16/174930.html",
-          "author": null,
-          "description": "付与されたクレジットを、無料のソフトウェアや金銭などと交換できる例も示されています。",
-          "link": "https://www.gamespark.jp/article/2026/11/16/174930.html",
-          "publishedOn": "2026-11-16T11:08:50.000Z",
-          "wordCount": 2313,
-          "title": "マイクロソフト、ゲーミングPCなどの“空きGPU”をAI学習に活用する特許出願―提供した計算量に応じたクレジット付与の例も | Game*Spark - 国内・海外ゲーム情報サイト",
-          "imageUrl": "https://www.gamespark.jp/imgs/ogp_f/1219961.jpg"
-        },
-        {
-          "id": "https://newsdig.tbs.co.jp/articles/-/3088634",
-          "author": null,
-          "description": "日清食品は、利用していた外部サービスへの不正アクセスにより、LINEの公式アカウントを友だち追加していた利用者の情報など、137万件あまりが外部に漏えいしたと発表しました。◆漏えいした個人情報・今年9月9日…",
-          "link": "https://newsdig.tbs.co.jp/articles/-/3088634",
-          "publishedOn": "2026-11-16T10:25:52.000Z",
-          "wordCount": 561,
-          "title": "【速報】日清食品　LINE公式アカウントに「友だち追加」していたユーザーIDやアカウント名137万件超情報漏えい　外部サービスに不正アクセスで | TBS NEWS DIG",
-          "imageUrl": "https://newsdig.ismcdn.jp/mwimgs/a/a/1200w/img_aac1035714766d5487b07f03c7c21175440366.jpg"
-        },
-        {
-          "id": "https://gigazine.net/news/20261116-ai-literary-world/",
-          "author": null,
-          "description": "生成AIの発達により自然な言葉づかいで物語性のある文章もAIが生成できるようになったことで、AIで年間200冊のロマンス小説を執筆する作家の例や、執筆に生成AIを使った疑いで出版を停止した騒動、「AIで書いたのではないか」と疑惑を受けた短編小説が国際文学賞の最優秀賞を受賞した一件など、さまざまな議論が文学界で...",
-          "link": "https://gigazine.net/news/20261116-ai-literary-world/",
-          "publishedOn": "2026-11-16T10:02:10.000Z",
-          "wordCount": 4310,
-          "title": "AIが文学界を揺るがしている",
-          "imageUrl": "https://i.gzn.jp/img/2026/11/16/ai-literary-world/00.jpg"
-        },
-        {
-          "id": "https://gigazine.net/news/20261116-oled-macbook-pro/",
-          "author": null,
-          "description": "Appleが2026年11月6日に発売した有機EL(OLED)ディスプレイ搭載の新型MacBook Proについて「目が疲れる」「頭痛やめまいが起きる」といった報告が相次いでいます。従来モデルより美しい映像を表示できる一方で、画面の明るさを調整する仕組みが一部のユーザーに不快感を与えている可能性が指摘されています。 The MacBook...",
-          "link": "https://gigazine.net/news/20261116-oled-macbook-pro/",
-          "publishedOn": "2026-11-16T07:46:09.000Z",
-          "wordCount": 4301,
-          "title": "OLED搭載の新型MacBook Proで「目が疲れる」「頭痛がする」との報告が相次ぐ",
-          "imageUrl": "https://i.gzn.jp/img/2026/11/16/oled-macbook-pro/00.png"
         }
       ]
     }
