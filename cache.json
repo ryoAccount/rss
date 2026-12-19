@@ -220,16 +220,6 @@
           "wordCount": 2484,
           "title": "Andy Clarke answers six questions about Standout Designs for the Web",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/standout-design-thumbmnail.png"
-        },
-        {
-          "id": "https://css-tricks.com/?page_id=397984",
-          "author": "John Rhea",
-          "description": "The CSS scroll-state() query, surprisingly, has nothing to do with whether you’re doom-scrolling in a state of existential dread. It does, however, allow you to change the CSS used based on scrolling behavior.\nscroll-state() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/almanac/functions/s/scroll-state/",
-          "publishedOn": "2026-11-19T14:57:54.000Z",
-          "wordCount": 3935,
-          "title": "scroll-state()",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
         }
       ]
     },
@@ -350,6 +340,16 @@
       "feedUrl": "https://www.freecodecamp.org/news/rss/",
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
+        {
+          "id": "6b248ccd6d7e2be42de2b9ab",
+          "author": "Vikrant Bhalodia",
+          "description": "A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s",
+          "link": "https://www.freecodecamp.org/news/n8n-error-handling-and-retries/",
+          "publishedOn": "2026-12-18T01:30:53.000Z",
+          "wordCount": 12674,
+          "title": "How to Handle Errors and Retries in n8n Workflows",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e135008490269cb3022acbf/5ca3b15a-d21e-4a81-ac82-d899ba9c4ba1.png"
+        },
         {
           "id": "6b23095a5001b2ba89367ac6",
           "author": "Naomi Carrigan",
@@ -739,16 +739,6 @@
           "wordCount": 8036,
           "title": "How to Build a Browser-Based PDF Password Protector Using JavaScript",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3ad5640f-31b1-412d-a20c-d1180ae363f2.png"
-        },
-        {
-          "id": "6afdc8c04e123f818c6a048e",
-          "author": "Beau Carnes",
-          "description": "Data structures such as arrays, linked lists, stacks, queues, hash tables, trees, heaps, and graphs determine how a program stores data and how fast it can search, insert, and remove items. Big O nota",
-          "link": "https://www.freecodecamp.org/news/learn-data-structures-and-algorithms-in-python-with-visualizations/",
-          "publishedOn": "2026-11-18T15:48:16.000Z",
-          "wordCount": 1662,
-          "title": "Learn Data Structures and Algorithms in Python with Visualizations",
-          "imageUrl": "https://i.ytimg.com/vi/ybe6EGe_wjo/maxresdefault.jpg"
         }
       ]
     },
@@ -757,6 +747,106 @@
       "feedUrl": "https://techfeed.io/feeds/categories/all",
       "siteUrl": "http://techfeed.io/categories/all",
       "articles": [
+        {
+          "id": "https://techfeed.io/entries/6b25bc7d423e16d951b7fbfd?from=rss",
+          "author": null,
+          "description": "12月18日、テクノロジーメディアMakeUseOfのライターMahnoor Faisalが「This free plugin stops Claude Code from wasting its context window」と題した記事を公開した。コードを1行も書く前にコンテキストの70%が埋まる——そんな状況を無料プラグイン「Context Mode」が解決できると主張する内容で、Playwrightスナップショットのトークン消費を99%削減するというデータを示している。",
+          "link": "https://techfeed.io/entries/6b25bc7d423e16d951b7fbfd?from=rss",
+          "publishedOn": "2026-12-18T23:06:37.152Z",
+          "wordCount": 7995,
+          "title": "Claude Codeのコンテキストを最大99%節約する無料プラグイン「Context Mode」— ログやスナップショットをSQLiteにオフロードし、セッションを最大3時間に延ばすと主張",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797635196/entries/htt1bop1avyhtskix2vq.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b25bc6f423e16d951b7fbf7?from=rss",
+          "author": null,
+          "description": "12月18日、Stack Overflowが「Harnessing the cache to make your favorite AI faster」と題したポッドキャスト記事を公開した。OpenAIの推論チームがキャッシュ活用によるAI高速化の仕組みと設計思想を語った音声コンテンツで、2部構成のエピソードを記事として紹介している。ホストのRyanが、OpenAIの推論チームに属するMatthew FerrariとPhil Taye、およびエージェントシステム領域の担当者であるJoe Gershenson（肩書きはポッドキャスト内での紹介に基づく）の3名に話を聞いた。テーマはプロンプトキャッシュの不変性の維持、多層KVキャッシュとロードバランシングのトレードオフ、そしてモデル自身によるカーネル最適化という、インフラ深掘りの内容だ。最も面白いポイント：「KVキャッシュ」と「ロードバランシング」の綱引きLLMの推論において、KV（Key-Value）キャッシュはパフォーマンス最適化の中核的な仕組みだ。Transformerのアテンション計算では、過去のトークンに対するKeyとValueの...",
+          "link": "https://techfeed.io/entries/6b25bc6f423e16d951b7fbf7?from=rss",
+          "publishedOn": "2026-12-18T23:06:23.965Z",
+          "wordCount": 7946,
+          "title": "OpenAIエンジニアが語るLLM高速化の核心 — キャッシュとロードバランシングの綱引き、そしてモデルが自身のカーネルを最適化する未来",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797635183/entries/ogbdmdmyteqczerhlikl.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b25bc5f423e16d951b7fbf4?from=rss",
+          "author": null,
+          "description": "12月19日、Megan Cerulloが「FAA SMART AI system poses \"substantial danger\" to flyers, whistleblower claims in letter to Congress」と題した記事を公開した。この記事では、FAAが導入したAIシステム「SMART」について、現役の航空管制官が「乗客の安全に実質的な危険をもたらす」と議会に告発した件を詳しく伝えている。",
+          "link": "https://techfeed.io/entries/6b25bc5f423e16d951b7fbf4?from=rss",
+          "publishedOn": "2026-12-18T23:06:07.312Z",
+          "wordCount": 7971,
+          "title": "航空管制AIを4ヶ月で全米展開したFAAに現役管制官が告発 — 「気象注意報に準拠しないルート推奨」でヒューマン・イン・ザ・ループは機能しているか",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797635166/entries/gw4ofnhbtffhhunaglyq.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b25bc54423e16d951b7fbee?from=rss",
+          "author": null,
+          "description": "12月19日、Eurogamerが「Crusader Kings developer Paradox Interactive reportedly introduces generative AI mandate to its developers, with its use \"a company direction, not a personal choice\"」と題した記事を公開した。ゲームスタジオParadox Interactiveが開発者にAI使用を義務付け、拒否した場合は「結果が伴う」と明言した社内方針が明らかになったもので、ファンの批判が高まる中でのタイミングもあり、業界内外で波紋を広げている。",
+          "link": "https://techfeed.io/entries/6b25bc54423e16d951b7fbee?from=rss",
+          "publishedOn": "2026-12-18T23:05:56.527Z",
+          "wordCount": 8001,
+          "title": "Paradox InteractiveがAI使用を開発者に義務化 — 「オプトアウトはもはや選択肢にない」、拒否すれば人事評価に影響",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797635155/entries/plktl0j84el7p2nisdyu.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b25bc47423e16d951b7fbeb?from=rss",
+          "author": null,
+          "description": "12月16日、WordPress.comが「Sign In to WordPress.com with Your Claude Account」と題した記事を公開した。GoogleやAppleが長年担ってきた「ソーシャルログインの提供者」という役割に、AIアシスタントが初めて本格的に参入した——そう言えるインパクトを持つ発表だ。AnthropicのAIアシスタント「Claude」のアカウントを使ってWordPress.comにサインインできる新機能がベータ提供を開始した。",
+          "link": "https://techfeed.io/entries/6b25bc47423e16d951b7fbeb?from=rss",
+          "publishedOn": "2026-12-18T23:05:43.176Z",
+          "wordCount": 7949,
+          "title": "ClaudeアカウントでWordPress.comにログインできるように — GoogleやAppleと並ぶIDプロバイダーとしてAIアシスタントが台頭",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797635142/entries/kidm3bd0klprwe2zsbbb.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b25bc3a423e16d951b7fbe8?from=rss",
+          "author": null,
+          "description": "12月18日、ITnewsが「Chinese companies in cat-and-mouse game with US for AI chips」と題した記事を公開した。ある政策研究機関の推計では、2026年末時点で中国のAI計算能力の38%が密輸チップによるものになるとされている。東南アジア経由の迂回ルートが封じられつつある中、中国企業は米国データセンターへのリモートアクセスや欧州・韓国経由の新ルートへと活路を見出しており、米中のチップ攻防は一段と複雑化している。",
+          "link": "https://techfeed.io/entries/6b25bc3a423e16d951b7fbe8?from=rss",
+          "publishedOn": "2026-12-18T23:05:30.341Z",
+          "wordCount": 7951,
+          "title": "中国企業のNvidiaチップ迂回ルート、東南アジアから欧米へ転換——2026年末には密輸チップが中国AI計算能力の38%を占めるとの推計も",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797635129/entries/l5jodn0bt2kay6pn3qv0.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b25bc27423e16d951b7fbd5?from=rss",
+          "author": null,
+          "description": "12月19日、Stack Overflowが「Understanding evals, Part 1: Machine learning evaluation」と題した記事を公開した。LLMが台頭する現在、「evals（評価）」という言葉を耳にする機会が増えた。本シリーズはその第1回として、伝統的なML評価の基礎を扱う。ただし、公式の暗記が目的ではない。評価スコアが高いのに実際には役に立たないモデルを、どう見破るか——これが本記事の核心だ。99%の精度でも「何も検出しない」モデルが生まれる最も印象的な例から始めよう。1,000件のサンプルのうち990件が陰性、10件が陽性というデータセットで、すべてを「陰性」と予測するモデルがあるとする。このモデルの精度（Accuracy）は**99%**だ。しかし陽性を1件も検出できていない。ここで機能するのがバランス精度（Balanced Accuracy）だ。陽性クラスのリコールと陰性クラスのリコール（特異度）を平均するため、このモデルは(0% + 100%) / 2 = **50%**という妥当な評価になる。クラス不均衡への対処法は評価指標の選...",
+          "link": "https://techfeed.io/entries/6b25bc27423e16d951b7fbd5?from=rss",
+          "publishedOn": "2026-12-18T23:05:11.634Z",
+          "wordCount": 8008,
+          "title": "精度99%でも「何も検出しないモデル」が生まれる — ML評価スコアが楽観的になる構造的な理由",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797635110/entries/rjy4h5fytt9gjxvcrcbk.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b25bc1a423e16d951b7fbcd?from=rss",
+          "author": null,
+          "description": "12月19日、AWSが「Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore」と題した記事を公開した。この記事では、Amazon Bedrock AgentCoreのObservability機能を使ってAIエージェントのコストをエージェント・セッション・実行ステップ単位で可視化する方法について詳しく紹介されている。",
+          "link": "https://techfeed.io/entries/6b25bc1a423e16d951b7fbcd?from=rss",
+          "publishedOn": "2026-12-18T23:04:58.021Z",
+          "wordCount": 8038,
+          "title": "AIエージェントのコストをスパン単位で可視化 — Amazon Bedrock AgentCoreでエージェントごとの料金をドル換算で追跡する仕組みをAWSが公開",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797635097/entries/rpgrqmunnylsr20vx73u.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b25bc0d423e16d951b7fbbf?from=rss",
+          "author": null,
+          "description": "12月17日、Analytics India Magazineが「Accenture Rides AI and Cybersecurity Boom to 32 $100 Mn+ Deals」と題した記事を公開した。AIを売り物にするコンサルティング大手が、そのAIによって自社ビジネスが侵食されうるリスクを有価証券報告書に明記する——Accentureの最新決算は、AI時代のITサービス産業が抱える構造的矛盾を浮き彫りにしている。",
+          "link": "https://techfeed.io/entries/6b25bc0d423e16d951b7fbbf?from=rss",
+          "publishedOn": "2026-12-18T23:04:45.215Z",
+          "wordCount": 7969,
+          "title": "Accentureが四半期で1億ドル超の案件を32件獲得 — AIは自社ビジネスも縮小させうると有価証券報告書に記載",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797635084/entries/gu7pmg8ymjlhkqfkj9va.png"
+        },
+        {
+          "id": "https://techfeed.io/entries/6b25bbfb423e16d951b7fbb6?from=rss",
+          "author": null,
+          "description": "12月17日、Stability AIが「Introducing Stable Audio Signature Models: make an audio model yours」と題した記事を公開した。自分が権利を持つ音源でStable Audioをファインチューニングし、最大14個のモデルを同時にブレンドして生成できるという「Signature Models」機能の発表だ。SunoやUdioなど競合サービスが台頭する音楽生成AI市場において、Stability AIが「音の個性」という差別化軸で打ち出した新機能である。",
+          "link": "https://techfeed.io/entries/6b25bbfb423e16d951b7fbb6?from=rss",
+          "publishedOn": "2026-12-18T23:04:27.351Z",
+          "wordCount": 7981,
+          "title": "Stability AIの音楽生成AIがLoRAに対応 — 自分の楽曲でファインチューニングし、最大14モデルをブレンドして生成できる「Signature Models」",
+          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1797635066/entries/hqhl9nckaqoyzgsfijhf.png"
+        },
         {
           "id": "https://techfeed.io/categories/all/selections/daily/2026/12/18?from=rss",
           "author": null,
@@ -3546,96 +3636,6 @@
           "wordCount": 7876,
           "title": "【11月19日ランキング】楽天証券への不正アクセスについてまとめてみた／ほか19本",
           "imageUrl": "https://res.cloudinary.com/techfeed/image//fetch/w_1200,h_630,c_fill/https%3A%2F%2Fogimage.blog.st-hatena.com%2F10257846132616586766%2F14729835035340223800%2F1794963925"
-        },
-        {
-          "id": "https://techfeed.io/entries/6afd49dc49a7d098b46baedb?from=rss",
-          "author": null,
-          "description": "暗号資産交換業を運営するコインチェック株式会社（以下、コインチェック）。金融機関として、そして米ナスダック上場企業グループの一員として、厳しい統制が求められる企業である。そのコインチェック全社のAI推進を進める、執行役員CAO (Chief Administrative Officer)である宇都正洋氏に、AI時代とどう向き合い、コインチェックの社内体制をAIでどう再構築しようとしているのか、そのリアルな実態を詳しく伺った。  「AIと言っても、大きなガバナンスの論点がたくさんあるわけではない」── まずは自己紹介をお願いします。宇都 正洋氏: コインチェックで執行役員CAO (Chief Administrative Officer)を務めている宇都です。コーポレート本部長として、人事、経理、財務、それから社内ITサービス、いわゆる情シスを見ています。あと、2026年の4月に「コーポレートインテリジェンス部」という部署を立ち上げました。もともとバラバラに動いていた経営企画部とAIのチームを統合したものです。平たく言えば、経営データを、AIを通して、滑らかに経営の意思決定に繋ぐ部隊を作...",
-          "link": "https://techfeed.io/entries/6afd49dc49a7d098b46baedb?from=rss",
-          "publishedOn": "2026-11-19T02:30:00.000Z",
-          "wordCount": 7998,
-          "title": "「リスクを理解すれば、AIはもっと強い味方になる」— コインチェックCAOが語る、AIガバナンスとROIのリアル",
-          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1794984396/entries/h4ihrsgzjx0bdu2k8t5q.jpg"
-        },
-        {
-          "id": "https://techfeed.io/entries/6afe30b849a7d098b46c027f?from=rss",
-          "author": null,
-          "description": "11月17日、tej.asが「AI Fatigue Is Context Switching Fatigue: What Research Says」と題した記事を公開した。この記事では、AIエージェントを大量に並行運用することで生じる疲労の正体がコンテキストスイッチングにあるという研究知見について詳しく紹介されている。以下に、その内容を紹介する。",
-          "link": "https://techfeed.io/entries/6afe30b849a7d098b46c027f?from=rss",
-          "publishedOn": "2026-11-18T23:11:52.867Z",
-          "wordCount": 7950,
-          "title": "15本のAIエージェントを並行稼働させたら「何もしてないのに疲れた」— その正体はコンテキストスイッチングだった",
-          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1795043511/entries/fo8mjur2ftl8xn8xrgjo.png"
-        },
-        {
-          "id": "https://techfeed.io/entries/6afe30a649a7d098b46c025a?from=rss",
-          "author": null,
-          "description": "11月18日、Crunchbaseが「Sector Snapshot: Investors Turn Up The Volume On Voice AI」と題した記事を公開した。2026年のVoice AI投資はディール件数が大幅に減少している一方、調達総額は前年比67%増の95億ドルに達している。「有望な少数へ大資金を集中させる」という投資家の選別姿勢が、これほど鮮明に数字に表れたセクターは珍しい。",
-          "link": "https://techfeed.io/entries/6afe30a649a7d098b46c025a?from=rss",
-          "publishedOn": "2026-11-18T23:11:34.099Z",
-          "wordCount": 7965,
-          "title": "音声AIへの投資が前年比67%増の95億ドルに — 件数は減り、大型案件への集中が加速",
-          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1795043493/entries/cl5fuf9egxme5rz56jja.png"
-        },
-        {
-          "id": "https://techfeed.io/entries/6afe309849a7d098b46c0240?from=rss",
-          "author": null,
-          "description": "11月18日、Olivepowerが「Running Untrusted AI Agents on GKE Agent Substrate: Sub-Second, Zero-Idle, and Sandboxed」と題した記事を公開した。GKEの上に構築されたAgent Substrateを使い、信頼できないAIエージェントをサブ秒・ゼロアイドル・サンドボックス環境で安全に実行する手法を解説している。ソースコードはGitHubリポジトリopowbow/gke_substrate_stocksで公開されている（リポジトリ名は著者のGitHubアカウント名に由来する）。AIエージェントがコードをその場で生成・実行する時代において、従来のKubernetesの前提が崩れつつある。Googleはその問題に対して、GKEの上に新たなプリミティブ群を積み上げることで対応した。なぜ通常のPodではAIエージェントに不十分なのか従来のマイクロサービスは、コードレビュー・CI/CD・CVEスキャン・Binary Authorizationを経て検証済みのコンテナとして動作する。ホストカーネルをLinu...",
-          "link": "https://techfeed.io/entries/6afe309849a7d098b46c0240?from=rss",
-          "publishedOn": "2026-11-18T23:11:20.173Z",
-          "wordCount": 8042,
-          "title": "AIエージェントの「その場でコード実行」にKubernetesの前提が崩れる — GoogleがGKEに積み上げた3つの新プリミティブ",
-          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1795043479/entries/snqlwtgbqmd04rzmp8z4.png"
-        },
-        {
-          "id": "https://techfeed.io/entries/6afe308849a7d098b46c0228?from=rss",
-          "author": null,
-          "description": "11月19日、Nirmataが「How to use .cursorignore to keep secrets out of Cursor」と題した記事を公開した。AIコーディングツール「Cursor」を日常的に使っているエンジニアでも見落としがちなリスクがある。**.gitignoreに記載したファイルであっても、CursorのAIエージェントからは必ずしも保護されない**。Cursorは独自の無視リストを持っており、適切に設定しなければcredentials.jsonや*.pemといったファイルがエージェントにそのまま渡ってしまう。本記事はその仕組みと正しい設定手順を解説したものだ。",
-          "link": "https://techfeed.io/entries/6afe308849a7d098b46c0228?from=rss",
-          "publishedOn": "2026-11-18T23:11:04.482Z",
-          "wordCount": 8016,
-          "title": "CursorのAIエージェントに秘密鍵や認証情報を読まれていないか？ `.cursorignore`の正しい設定と見落としがちな3つの落とし穴",
-          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1795043463/entries/oxsznojpdkcqrpk50qyj.png"
-        },
-        {
-          "id": "https://techfeed.io/entries/6afe307a49a7d098b46c0218?from=rss",
-          "author": null,
-          "description": "11月19日、AWSが「Physical AI Production Designer: Cell Programming from Weeks to Hours」と題した記事を公開した。ロボット生産セルのプログラミングを最長8週間から数時間へ短縮するソリューション「Physical AI Production Designer」の詳細が明かされた。複雑な車体溶接ラインでは最大50のロボットセルが1ライン上に並ぶが、このソリューションはPLMデータ取込からPLCコード生成・仮想コミッショニングまでを一気通貫で自動化する。コード生成に留まらず、現場投入前にベンダー提供の仮想コントローラと物理シミュレーションの両方で検証まで完結させる点が、既存ツールとの最大の差別化点だ。",
-          "link": "https://techfeed.io/entries/6afe307a49a7d098b46c0218?from=rss",
-          "publishedOn": "2026-11-18T23:10:50.880Z",
-          "wordCount": 7972,
-          "title": "AWSがロボットセルのプログラミングを8週間から数時間に短縮するAIツールを発表 — 仮想コミッショニングでシム-to-リアルギャップも事前に潰す",
-          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1795043450/entries/m7elgrkk7rcx4m521fvb.png"
-        },
-        {
-          "id": "https://techfeed.io/entries/6afe306949a7d098b46c01f4?from=rss",
-          "author": null,
-          "description": "11月18日、Jason Koeblerが「The Department of Justice Is Using AI Detector Pangram Against Defense Attorneys」と題した記事を公開した。「AIスロップ」という言葉が連邦裁判所の公式書面に登場した——AI生成の粗悪なコンテンツを指すこの俗語が、今や司法省の検察官が弁護側を攻撃する武器として機能している。AIが幻覚で実在しない判例を引用した弁護士が叱責される事件が注目を集めてきたが、今回はさらに一歩踏み込んで、AI検出ツールそのものが訴訟戦術として持ち込まれた。",
-          "link": "https://techfeed.io/entries/6afe306949a7d098b46c01f4?from=rss",
-          "publishedOn": "2026-11-18T23:10:33.986Z",
-          "wordCount": 7948,
-          "title": "米司法省がAI検出ツールを法廷の攻撃材料に — 弁護側書面を「AIスロップ」と断じ、証拠として提出",
-          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1795043432/entries/dy95blxvbkmegpgwidek.png"
-        },
-        {
-          "id": "https://techfeed.io/entries/6afe305749a7d098b46c01e8?from=rss",
-          "author": null,
-          "description": "11月18日、Nirmataが「How to stop AI coding agents from committing secrets to git」と題した記事を公開した。AIコーディングエージェントがAPIキーや認証情報などのシークレットをgitにコミット・プッシュするのを防ぐための多層防御アプローチについて、Claude Codeを題材に解説している。",
-          "link": "https://techfeed.io/entries/6afe305749a7d098b46c01e8?from=rss",
-          "publishedOn": "2026-11-18T23:10:15.251Z",
-          "wordCount": 8178,
-          "title": "AIエージェントがAPIキーをgitにコミットするのを防ぐ4層防御 — Claude Codeを題材に「どの層が何を止められないか」まで解説",
-          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1795043414/entries/ovfq8buetfgmblslrptf.png"
-        },
-        {
-          "id": "https://techfeed.io/entries/6afe304849a7d098b46c01db?from=rss",
-          "author": null,
-          "description": "11月17日、Google Cloudのエンジニアリングブログ寄稿者であるAmir Davidoffが「alpha_inference: Autonomous AI Inference Optimization with Google Cloud AlphaEvolve」と題した記事を公開した。Google Cloud AlphaEvolveとGemini 4 Argon（APIモデル名：gemini-4-argon）を組み合わせてvLLMやGPUカーネルを自律的に最適化するOSSツール「alpha_inference」について詳しく紹介されている。",
-          "link": "https://techfeed.io/entries/6afe304849a7d098b46c01db?from=rss",
-          "publishedOn": "2026-11-18T23:10:00.416Z",
-          "wordCount": 8049,
-          "title": "AIがAIの推論を自律最適化する時代へ — $92のGPU実験でレイテンシ62%削減を達成したOSSツール「alpha_inference」",
-          "imageUrl": "https://res.cloudinary.com/techfeed/image/upload/w_1200,h_630,c_fill/f_auto/v1795043399/entries/zjili9op9vxh7uvihwqc.png"
         }
       ]
     },
@@ -3651,6 +3651,216 @@
       "siteUrl": "https://b.hatena.ne.jp/hotentry/it",
       "articles": [
         {
+          "id": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
+          "author": null,
+          "description": "米Googleは12月18日（現地時間）、「Gemini Helium」を発表した。高い推論能力を維持しながら、処理速度とコスト効率を改善したモデルで、同日より開発者、企業、一般ユーザー向けにグローバルで展開が始まっている。",
+          "link": "https://forest.watch.impress.co.jp/docs/news/2166278.html",
+          "publishedOn": "2026-12-18T23:15:29.000Z",
+          "wordCount": 5173,
+          "title": "「Hydrogen」からわずか5週間、Googleが後継「Gemini Helium」を投入 ～料金据え置きで速く・賢く／「Gemini エージェント」では既定モデルに",
+          "imageUrl": "https://forest.watch.impress.co.jp/img/wf/list/2166/278/image1.png"
+        },
+        {
+          "id": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+          "author": null,
+          "description": "米Googleは12月18日（現地時間）、新たなAIモデル「Gemini Helium」（ヘリウム）を発表した。処理速度とコスト効率を重視したモデルで、コーディングや複数のAIエージェントによる並列処理、日常の複雑なタスクなどに適しているという。同日から世界で順次提供を開始した。一般ユーザーは無料版のGeminiアプリでも利用で...",
+          "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+          "publishedOn": "2026-12-18T23:06:05.000Z",
+          "wordCount": 1363,
+          "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004199/10015300/2048"
+        },
+        {
+          "id": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+          "author": null,
+          "description": "ReleaseDecember 18, 2026•2 minutes read GitHub Apps now trust Actions workflows as credentials As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can use...",
+          "link": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+          "publishedOn": "2026-12-18T19:31:57.000Z",
+          "wordCount": 874,
+          "title": "GitHub Apps now trust Actions workflows as credentials",
+          "imageUrl": "https://blog.github.com/media/changelog/github-apps-now-trust-actions-workflows-as-credentials/hero.jpg"
+        },
+        {
+          "id": "https://github.com/anthropics/rattle",
+          "author": null,
+          "description": "Rattle is a Rust-like, dependently-typed language with the following goals: Correctness: Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the target processor. It includes memory safety by default but scales up to function...",
+          "link": "https://github.com/anthropics/rattle",
+          "publishedOn": "2026-12-18T16:42:56.000Z",
+          "wordCount": 4924,
+          "title": "GitHub - anthropics/rattle",
+          "imageUrl": "https://opengraph.githubassets.com/60e0a48a8be16cdd8b3e19251d23aa7689b424efdcfaafa88a0c4791d62327ac/anthropics/rattle"
+        },
+        {
+          "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "author": null,
+          "description": "Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security...",
+          "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "publishedOn": "2026-12-18T16:42:33.000Z",
+          "wordCount": 7294,
+          "title": "Introducing Gemini Helium",
+          "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png"
+        },
+        {
+          "id": "https://www.nikkei.com/article/DGXZQOUC18CDC0Y6A211C2000000/",
+          "author": null,
+          "description": "カバヤ食品（岡山市）は18日、同社が運用するサーバーに外部から不正アクセスがあったと発表した。被害拡大防止のためネットワークを遮断し、主力の「タフグミ」を含む全商品の出荷を停止した。17日午前8時ごろに外部からの不正アクセスを確認し、基幹システムと関連するネットワークを遮断した。オンライン受注",
+          "link": "https://www.nikkei.com/article/DGXZQOUC18CDC0Y6A211C2000000/",
+          "publishedOn": "2026-12-18T16:01:49.000Z",
+          "wordCount": 299,
+          "title": "カバヤ食品に不正アクセス、「タフグミ」など全商品を出荷停止 - 日本経済新聞",
+          "imageUrl": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO4057227018122026000000-1.png?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&h=630&upscale=false&w=1200&s=2966ba5ae816deb4154c6b903b4ddbbe"
+        },
+        {
+          "id": "https://www.family.co.jp/info/info_20261218.html",
+          "author": null,
+          "description": "「ファミマネットワークプリント」スマートフォンアプリにおける 不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ 2026年12月18日 お客さま各位 株式会社ファミリーマート シャープマーケティングジャパン株式会社 このたび、株式会社ファミリーマートが、シャープマーケティングジャパン株式会社のネッ...",
+          "link": "https://www.family.co.jp/info/info_20261218.html",
+          "publishedOn": "2026-12-18T15:30:02.000Z",
+          "wordCount": 254,
+          "title": "「ファミマネットワークプリント」スマートフォンアプリにおける 不正アクセスおよび印刷情報の一部漏洩のおそれに関するお知らせ",
+          "imageUrl": "https://www.family.co.jp/etc/designs/family/component/img/og_image.jpg"
+        },
+        {
+          "id": "https://news.yahoo.co.jp/articles/d606ca62d47b42e935dca94e837ba969ab2f24ca",
+          "author": null,
+          "description": "菓子メーカーのカバヤ食品（岡山市）は18日、同社が運用するサーバーが不正アクセスを受けたと発表した。被害拡大防止のために基幹システムを停止したため、「タフグミ」など全商品の出荷を停止した。外部の専門機関と連携し、個人情報の流出の有無などについて調査している。 17日午前8時ごろ、同社が運用するサーバー...",
+          "link": "https://news.yahoo.co.jp/articles/d606ca62d47b42e935dca94e837ba969ab2f24ca",
+          "publishedOn": "2026-12-18T14:46:43.000Z",
+          "wordCount": 1635,
+          "title": "カバヤ食品に不正アクセス　全商品の出荷停止（共同通信） - Yahoo!ニュース",
+          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/default.jpg?exp=10800"
+        },
+        {
+          "id": "https://automaton-media.com/articles/newsjp/20261218-485974/",
+          "author": null,
+          "description": "2年間制作中のゲームを「AI製の粗悪品」扱いされた開発者の嘆きが話題に。でも問題は“見せ方”にもありそう Redditにて、2年間かけて開発してきたゲームを「AI slop」だと決めつけられた開発者の投稿が話題となっている。共感が寄せられる一方で、開発者の「見せ方」にも問題があると指摘する声もみられる。 海外掲示板Re...",
+          "link": "https://automaton-media.com/articles/newsjp/20261218-485974/",
+          "publishedOn": "2026-12-18T13:44:05.000Z",
+          "wordCount": 19860,
+          "title": "2年間制作中のゲームを「AI製の粗悪品」扱いされた開発者の嘆きが話題に。でも問題は“見せ方”にもありそう - AUTOMATON",
+          "imageUrl": "https://automaton-media.com/wp-content/uploads/2026/12/20261218-485974-header.jpg"
+        },
+        {
+          "id": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+          "author": null,
+          "description": "こんにちは！　atama plusのtakeiです。 最近、Claude CodeのProjectsがTeamプランでも使えるようになりました[1]。2週間ほど使ってみてとても気に入り、Claude Codeでの作業はすべてProjectsに移しました。ターミナルでClaude Codeを起動することもなくなりました。もともとクラウドセッション（Claude Code on the web...",
+          "link": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+          "publishedOn": "2026-12-18T13:07:33.000Z",
+          "wordCount": 589,
+          "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--N7wQ5TbP--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%2520Projects%25E3%2581%25AB%25E3%2581%2599%25E3%2581%25B9%25E3%2581%25A6%25E3%2581%25AE%25E4%25BD%259C%25E6%25A5%25AD%25E3%2582%2592%25E7%25A7%25BB%25E3%2581%2597%25E3%2581%25A6%25E3%2580%2581%25E3%2582%25BF%25E3%2583%25BC%25E3%2583%259F%25E3%2583%258A%25E3%2583%25AB%25E3%2581%25A7Claude%2520Code%25E3%2582%2592%25E8%25B5%25B7%25E5%258B%2595%25E3%2581%2597%25E3%2581%25AA%25E3%2581%258F%25E3%2581%25AA%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:yutake27%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RjOTM3M2I1YWUuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:atama%2520plus%2520techblog%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzQyNTc2ZTM0OTQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
+        },
+        {
+          "id": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
+          "author": null,
+          "description": "「.jp」ドメインを管理する日本レジストリサービス（JPRS）は12月18日、19日に予定していたサーバ証明書の失効について、一部を22日まで延期すると発表した。対象の中に、人命や重要インフラなどに重大な影響を及ぼしかねない証明書が混じっている可能性があることを踏まえ、利用状況を精査するための延期だという。 サ...",
+          "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004197/",
+          "publishedOn": "2026-12-18T11:48:45.000Z",
+          "wordCount": 1331,
+          "title": "サーバ証明書の一斉失効、一部を22日に延期　「人命や重要インフラなどに重大な影響」の可能性　JPRS",
+          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/18/2000004197/10015282/2048"
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261218de93748",
+          "author": null,
+          "description": "自律的に判断してロボットを動かすフィジカルAIの開発に向けて、国内企業40社あまりが設立したノエトラは18日、初めての成果として日本語の性能などに優れた2種類の言語モデルを公開しました。 ノエトラ…",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261218de93748",
+          "publishedOn": "2026-12-18T11:40:10.000Z",
+          "wordCount": 474,
+          "title": "フィジカルAI 「ノエトラ」 初めての言語モデルを公開 | NHKニュース",
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93748/20261218de93748_E0000289493_1_l.jpg"
+        },
+        {
+          "id": "https://news.web.nhk/newsweb/na/nd-20261218de93978",
+          "author": null,
+          "description": "ファミリーマートは、スマートフォンのアプリで登録した写真や書類などを店舗のコピー機で印刷できるサービスが不正アクセスを受け、36万件あまりの印刷データが漏えいしたおそれがあると発表しました。 漏えい…",
+          "link": "https://news.web.nhk/newsweb/na/nd-20261218de93978",
+          "publishedOn": "2026-12-18T11:33:36.000Z",
+          "wordCount": 456,
+          "title": "ファミリーマート 店頭印刷サービスで36万件余 漏えいのおそれ | NHKニュース",
+          "imageUrl": "https://imgu.web.nhk/news/u/news/nd/kiji/20261218de93978/20261218de93978_E0000290722_1_l.jpg"
+        },
+        {
+          "id": "https://japan.cnet.com/article/35256619/",
+          "author": null,
+          "description": "国土交通省は12月18日、受取人の指定通りに「置き配」した荷物が盗まれても、宅配業者は原則として補償しないとの指針を公表した。玄関先など指定の場所に荷物を置いた時点で、受取人への引き渡しが完了するためだ。",
+          "link": "https://japan.cnet.com/article/35256619/",
+          "publishedOn": "2026-12-18T11:14:40.000Z",
+          "wordCount": 3302,
+          "title": "置き配後の盗難、原則として宅配業者の補償対象外　国交省が指針",
+          "imageUrl": "https://japan.cnet.com/storage/2026/12/18/b86d3ad00f2b50a33a51f73c46c3d1bf/large.jpg"
+        },
+        {
+          "id": "https://gigazine.net/news/20261218-ai-finding-shakespeare/",
+          "author": null,
+          "description": "歴史学者のベンジャミン・ブリーン氏がClaude CodeやCodexといったAIエージェントを用いてウィリアム・シェイクスピアに関する資料を見いだすことに成功しました。 Finding Shakespeare in a haystack - by Benjamin Breen https://resobscura.substack.com/p/finding-shakespeare-in-a-haystack シェイクスピアの作品は...",
+          "link": "https://gigazine.net/news/20261218-ai-finding-shakespeare/",
+          "publishedOn": "2026-12-18T11:03:22.000Z",
+          "wordCount": 4409,
+          "title": "AIエージェントを使ってこれまで知られていなかった「シェイクスピアが借金で訴えられていた裁判記録」を発見することに成功",
+          "imageUrl": "https://i.gzn.jp/img/2026/12/18/ai-finding-shakespeare/00.png"
+        },
+        {
+          "id": "https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2166137.html",
+          "author": null,
+          "description": "ローカルで動作可能な音楽生成AI「ACE Music v1 Flash」が公開された。先に商用モデルの「ACE Music v1」が公開されているが、これとは別のAIモデル。ローカルでの音楽生成に向けたバランスで作られ、オープンソースで公開されている。",
+          "link": "https://forest.watch.impress.co.jp/docs/serial/usecopilotpc/2166137.html",
+          "publishedOn": "2026-12-18T10:44:03.000Z",
+          "wordCount": 5159,
+          "title": "窓の杜の歌が10秒で完成！ 日本語で歌うローカル作曲AI「ACE Music v1 Flash」【使ってわかるAI PC】",
+          "imageUrl": "https://forest.watch.impress.co.jp/img/wf/list/2166/137/08.png"
+        },
+        {
+          "id": "https://github.com/jonathanmuller/NoModem",
+          "author": null,
+          "description": "No modem chip. No SIM card. A real mobile network and real data. Any ESP32-S3 should do. Left: a plain dev kit (photo: Espressif). Right: our own board, built around an ESP32-S3-WROOM-1U; its extra parts only helped debugging. Tried another board? Tell us. An ESP32-S3 normally does Wi-Fi and Blue...",
+          "link": "https://github.com/jonathanmuller/NoModem",
+          "publishedOn": "2026-12-18T10:06:44.000Z",
+          "wordCount": 7540,
+          "title": "GitHub - jonathanmuller/NoModem: LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+          "imageUrl": "https://opengraph.githubassets.com/dde96ebf73164f4ccdef757eef495a340b9b05dc72a8bdd970e1cb476e60b33c/jonathanmuller/NoModem"
+        },
+        {
+          "id": "https://gigazine.net/news/20261218-gpt-6-3-astra-find-cracks-encryption/",
+          "author": null,
+          "description": "中国の清華大学で博士研究員として働く数学者の張凱毅氏が、OpenAIのコーディングエージェントであるCodexでGPT-6.3 Astraを使い、RSA暗号よりも短い鍵で高い強度と高速処理を実現する楕円曲線暗号の脆弱(ぜいじゃく)性を発見したと報告しています。 Some Progress on the Discrete Logarithm Problem · Kaiyi Zhang htt...",
+          "link": "https://gigazine.net/news/20261218-gpt-6-3-astra-find-cracks-encryption/",
+          "publishedOn": "2026-12-18T10:01:46.000Z",
+          "wordCount": 4254,
+          "title": "OpenAIのGPT-6.3 Astraで現代のデジタルシステムの基盤となっている楕円曲線暗号を攻撃する理論的な方法を発見したと中国・清華大学の数学者が報告",
+          "imageUrl": "https://i.gzn.jp/img/2026/12/18/gpt-6-3-astra-find-cracks-encryption/00_m.jpg"
+        },
+        {
+          "id": "https://techblog.goinc.jp/entry/2026/12/20/090000",
+          "author": null,
+          "description": "こんにちは！タクシーアプリ『GO』のiOS版を開発している和尚です。 GO Tech Blogでは初めまして！ さっそくですが、今回はアプリ内のデバッグ機能をCodexやClaude CodeといったAIエージェントから操作できるようにした話を書いていきたいと思います。 この記事で話したいこと ここ一年の開発プロセスの変わりようには、...",
+          "link": "https://techblog.goinc.jp/entry/2026/12/20/090000",
+          "publishedOn": "2026-12-18T08:24:30.000Z",
+          "wordCount": 1109,
+          "title": "iOSアプリにMCPサーバーを組み込み、AIエージェントからデバッグ機能を操作する - GO Tech Blog",
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/2288068ee181e4b45f86a2195fcd251fedfe80e6/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fgo_dev%2F20261216%2F20261216104331.jpg"
+        },
+        {
+          "id": "https://ascii.jp/elem/000/004/462/4462158/",
+          "author": null,
+          "description": "パスワード管理サービス「1Password」のブラウザー拡張機能に、保存している個人情報が漏えいする恐れがあることがわかった。セキュリティー企業のTerra Securityが12月17日、「1Leak」と名付けた問題の詳細を公表した。 問題が見つかったのは、Webサイトのログイン画面や決済画面などで、保存している情報を自動入力す...",
+          "link": "https://ascii.jp/elem/000/004/462/4462158/",
+          "publishedOn": "2026-12-18T07:42:34.000Z",
+          "wordCount": 1639,
+          "title": "1Passwordの自動入力機能に情報漏えいのおそれ　設定確認を",
+          "imageUrl": "https://ascii.jp/img/2026/12/18/4567341/xl/54b373f658dc69b3.png?20200122"
+        },
+        {
+          "id": "https://speakerdeck.com/oikon48/claude-code-2026-2027",
+          "author": null,
+          "description": "Oikonさんと振り返る！2026年のClaude Codeと、 2027年の備え https://findy.connpass.com/event/414147/",
+          "link": "https://speakerdeck.com/oikon48/claude-code-2026-2027",
+          "publishedOn": "2026-12-18T04:20:37.000Z",
+          "wordCount": 1908,
+          "title": "Claude Codeの2026年の振り返りと、2027年の展望",
+          "imageUrl": "https://files.speakerdeck.com/presentations/888e92c989d349bcbd2848d93fa7ef36/slide_0.jpg?41812462"
+        },
+        {
           "id": "https://tech.speee.jp/entry/from-member-to-owner",
           "author": null,
           "description": "※この記事は、2026 Speee Advent Calendar 18日目の記事です。昨日の記事はこちら 目次 はじめに 開発メンバーから、プロジェクトオーナーへ どんなプロジェクトだったか 先輩のエンジニアとの役割分担 4月から、私が責任者になった タスクはすべて完了したのに、成果が出ていなかった 進め方は開発メンバーのころのまま...",
@@ -3659,6 +3869,26 @@
           "wordCount": 788,
           "title": "開発メンバーから、プロジェクトオーナーへ ―― 新卒2年目エンジニアが「タスクの完了」から「KPI」に責任を持つまで - Speee DEVELOPER BLOG",
           "imageUrl": "https://ogimage.blog.st-hatena.com/6653586347153657344/14729835035353484447/1797561002"
+        },
+        {
+          "id": "https://www.e-hon.ne.jp/Sorry.html",
+          "author": null,
+          "description": "2026年12月18日 不正アクセスによるe-honサイト一時停止および個人情報漏えいのおそれに関するお詫びとお知らせ【第2報】 お客様ならびに関係者の皆様へ 先般お知らせいたしました、当社が運営するECサイト「全国書店ネットワークe-hon」（以下「本サイト」といいます）への不正アクセスにつきまして、その後の調査の結...",
+          "link": "https://www.e-hon.ne.jp/Sorry.html",
+          "publishedOn": "2026-12-18T02:20:20.000Z",
+          "wordCount": null,
+          "title": "e-honサイトの一時停止について│全国書店ネットワーク e-hon",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news037.html",
+          "author": null,
+          "description": "複合機のメールが止まっても「仕様通り」　Exchange OnlineのSMTP基本認証、1月末から無効化：ITニュースピックアップ MicrosoftはExchange OnlineのSMTP AUTH基本認証を2027年1月末から順次無効化するとあらためて告知した。遮断後の緊急要請は受け付けないとし、OAuthへの移行や、最大50メールボックスを対象とした猶...",
+          "link": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news037.html",
+          "publishedOn": "2026-12-18T02:10:23.000Z",
+          "wordCount": 3339,
+          "title": "複合機のメールが止まっても「仕様通り」　Exchange OnlineのSMTP基本認証、1月末から無効化",
+          "imageUrl": "https://image.itmedia.co.jp/enterprise/articles/2612/18/cover_news037.jpg"
         },
         {
           "id": "https://aws.amazon.com/jp/blogs/news/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
@@ -3689,6 +3919,16 @@
           "wordCount": 1316,
           "title": "Gmail、「他社メアドを送信元に」機能廃止を撤回　ユーザーの声を受け存続へ",
           "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2612/18/2000004171/10015208/2048"
+        },
+        {
+          "id": "https://practical-ethics.hatenablog.jp/entry/2026/12/18/005407",
+          "author": null,
+          "description": "この記事は、生成AIアドベントカレンダー2026の18日目の記事である。また、本記事はタイポ修正を除きすべて人間の手で書かれている。 本記事ではAIをガンガン使って研究している私のAI環境を紹介する（「ガンガン研究する」ではない）。昨年の12月も同様の記事を書いた。（昨年と大幅に状況が変わった様子がよくわかると...",
+          "link": "https://practical-ethics.hatenablog.jp/entry/2026/12/18/005407",
+          "publishedOn": "2026-12-18T00:55:44.000Z",
+          "wordCount": 390,
+          "title": "AIツールをガンガン使って研究する（2026年版） - 実践的倫理学",
+          "imageUrl": "https://ogimage.blog.st-hatena.com/6802418398316806448/14729835035356323950/1797553504"
         },
         {
           "id": "https://pc.watch.impress.co.jp/docs/topic/feature/2165856.html",
@@ -3739,6 +3979,16 @@
           "wordCount": 1475,
           "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
           "imageUrl": "https://www.publickey1.jp/2026/railway-websites-launch.png"
+        },
+        {
+          "id": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+          "author": null,
+          "description": "1Password's Autofill Menu Leaked Your Name, Email and Card Digits to Any Web PageDecember 17, 2026 We found that 1Password's autofill menu leaked your name, your email addresses and the first and last four digits of every saved card to any web page you visited while your vault was unlocked. A pag...",
+          "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+          "publishedOn": "2026-12-17T23:03:49.000Z",
+          "wordCount": 3124,
+          "title": "1Password Autofill Leaked Name, Email & Card Digits",
+          "imageUrl": "https://cdn.prod.website-files.com/69ae0fbab3042e626006d4c5/6ac637c1d7ec90ffc148695f_Rocks%201.png"
         },
         {
           "id": "https://piyolog.hatenadiary.jp/entry/2026/12/18/073854",
@@ -3821,6 +4071,16 @@
           "imageUrl": "https://nodejs.org/en/next-data/og/vulnerability/Node.js%20%E2%80%94%20Node.js%2026.15.1%20fixes%20a%20critical%20vulnerability%20in%20JSON.parse"
         },
         {
+          "id": "https://nowokay.hatenablog.com/entry/2026/12/18/030822",
+          "author": null,
+          "description": "今年のローカルLLMをふりかえります 生成AI Advent Calendar 2026の7日目の記事です(10日遅れ)。 https://adventar.org/calendars/12942 今年はローカルLLMが一番面白かった年になるんじゃないかなと思います。あとで並べますが、40モデルくらい紹介記事かいてますね。 使えるようになったと思っていたら、実務向けにな...",
+          "link": "https://nowokay.hatenablog.com/entry/2026/12/18/030822",
+          "publishedOn": "2026-12-17T19:44:12.000Z",
+          "wordCount": 1534,
+          "title": "2026年のローカルLLMまとめ - きしだのHatena",
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/a82ce1777a8c5c1384ee9dfe738adc4c9a76189c/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnowokay%2F20261218%2F20261218030700.png"
+        },
+        {
           "id": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
           "author": null,
           "description": "Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して分析してくれます。ダッシュボードの画面を何枚も行き来して...",
@@ -3839,6 +4099,26 @@
           "wordCount": 5087,
           "title": "「PHP」で15件の脆弱性を修正、「CVSS 4.0」の基本値は最高「9.3」／v8.6.1、v8.5.14、v8.4.29、v8.3.38、v8.2.37が公開",
           "imageUrl": "https://forest.watch.impress.co.jp/img/wf/list/2165/864/php.jpg"
+        },
+        {
+          "id": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html",
+          "author": null,
+          "description": "1.はじめに 国内の企業等の組織の皆様が年末年始の長期休暇を迎えるに当たり、長期休暇期間中に必要となるセキュリティ対策についてご案内します。長期休暇期間中は、システム管理者をはじめとする関係者が長期間不在となるなど、通常とは異なる体制となることが想定されます。その間にセキュリティインシデントが発生し...",
+          "link": "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html",
+          "publishedOn": "2026-12-17T14:01:23.000Z",
+          "wordCount": 1562,
+          "title": "2026年度 年末年始におけるセキュリティ対策について | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
+          "imageUrl": "https://www.ipa.go.jp/k3q2q400000050d7-img/k3q2q400000050dg.jpg"
+        },
+        {
+          "id": "https://anond.hatelabo.jp/20261205023035",
+          "author": null,
+          "description": "SNSで大流行したブラウザの人生シミュレーション『80億分の1（1 in 8 Billion）』。 国連やWHOの統計をもとに、地球のどこかにランダムで生まれて一生を見届けるだけのシンプルなゲームだが、広告もPR案件も一切なしで、ピーク時は同時接続12万人に達したらしい。 どうやってあんなに広がったのか気になって、作者の制作...",
+          "link": "https://anond.hatelabo.jp/20261205023035",
+          "publishedOn": "2026-12-17T13:18:03.000Z",
+          "wordCount": 317,
+          "title": "広告費ゼロ・AIと4時間で作った人生ゲーム『80億分の1』が同接12万人までバズった経緯が面白かった",
+          "imageUrl": "https://anond.hatelabo.jp/assets/images/og-image-1500.gif"
         },
         {
           "id": "https://tellme.tokyo/post/2026/12/16/rex/",
@@ -3889,6 +4169,16 @@
           "wordCount": 4320,
           "title": "使い込むほど成長するAIエージェント「Hermes Agent」の公式スマホアプリ「Hermes Mobile」が登場",
           "imageUrl": "https://i.gzn.jp/img/2026/12/17/hermes-agent-mobile-app/00.png"
+        },
+        {
+          "id": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
+          "author": null,
+          "description": "はじめに 今年も残るところ2週間程度となりました。年末にやることといえば一年を振り返って来年の目標とかを考えることだと思います。 ということで、この記事では、今年一年によく使ったライブラリやツールをまとめ、使ってみた感想や来年以降も使っていきたいかということをまとめていこうと思います。 ためになるか...",
+          "link": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
+          "publishedOn": "2026-12-17T09:31:17.000Z",
+          "wordCount": 706,
+          "title": "今年使ったGo周りの技術スタック",
+          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--qUpOzZXy--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25BB%258A%25E5%25B9%25B4%25E4%25BD%25BF%25E3%2581%25A3%25E3%2581%259FGo%25E5%2591%25A8%25E3%2582%258A%25E3%2581%25AE%25E6%258A%2580%25E8%25A1%2593%25E3%2582%25B9%25E3%2582%25BF%25E3%2583%2583%25E3%2582%25AF%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2597%25E3%2582%258D%25E3%2581%25AD%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RiN2JlYWMwOGYuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
         },
         {
           "id": "https://hikalium.hatenablog.jp/entry/2026/12/17/180618",
@@ -4259,6 +4549,16 @@
           "wordCount": 706,
           "title": "コードを1行も書かず、レビューもAIに任せる。Rubyの父・まつもとゆきひろが自らを開発ループから外した理由 - エンジニアtype | 転職type",
           "imageUrl": "https://type.jp/et/feature/wp-content/uploads/2026/12/Matz_EXvibecoding.jpg"
+        },
+        {
+          "id": "https://engineers.ntt.com/entry/202612-cognium-world-model/entry",
+          "author": null,
+          "description": "運用を自律化するには、AIエージェントが操作の結果を事前に試せる「運用対象の動かせるコピー」が必要だと考えています。 この記事では、そのコピーである世界モデルをどう作り、何に答えさせているのかを紹介します。 全2回の連載の1回目です。 はじめに AIエージェントに運用を任せるときの3つの壁 世界モデルの層と...",
+          "link": "https://engineers.ntt.com/entry/202612-cognium-world-model/entry",
+          "publishedOn": "2026-12-16T05:16:13.000Z",
+          "wordCount": 467,
+          "title": "AIエージェントが知ったかぶりをしないように、世界モデルを作った - NTT docomo Business Engineers' Blog",
+          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/d1907a4750a889db530d536b2403f443c65cf668/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FN%2FNTTCom%2F20261202%2F20261202134725.png"
         },
         {
           "id": "https://www.sbbit.jp/article/cont1/189177",
@@ -11689,336 +11989,6 @@
           "wordCount": 5065,
           "title": "「PHP」で17件の脆弱性に対処、認証不要のリモートコード実行につながる“致命的”なものも／v8.5.13、v8.4.28、v8.3.37、v8.2.36が公開",
           "imageUrl": "https://forest.watch.impress.co.jp/img/wf/list/2158/039/php.jpg"
-        },
-        {
-          "id": "https://gigazine.net/news/20261119-speech-cpp/",
-          "author": null,
-          "description": "日本語特化型の音声認識AI「Haas-ja-v1.0」や音声合成AI「Irodori-TTS」などを1つの実行環境にまとめた無料のオープンソースツールが「speech.cpp」です。GPUが不要でブラウザから文字起こしや音声読み上げが可能とのことなので実際に使ってみました。 nyosegawa/speech.cpp: Speech synthesis, speech recognition and ...",
-          "link": "https://gigazine.net/news/20261119-speech-cpp/",
-          "publishedOn": "2026-11-19T14:07:49.000Z",
-          "wordCount": 4360,
-          "title": "録音の文字起こし・リアルタイム文字起こし・テキストの音声読み上げができる「speech.cpp」はGPU不要でCPUだけで動作可能",
-          "imageUrl": "https://i.gzn.jp/img/2026/11/19/speech-cpp/00.png"
-        },
-        {
-          "id": "https://www.assdr.kyoto-u.ac.jp/ssc/consulting_ai/",
-          "author": null,
-          "description": "Index はじめに AIは間違うことがあると認識する AIは迎合的であることを認識する AIは機械であることを忘れない 重要なことはAIだけに頼って判断しない AI依存になっていないかチェックする AI任せにしない はじめに みなさんは、学業や研究において、GeminiやChatGPTなどの汎用的な生成AIを日常的に活用していることと...",
-          "link": "https://www.assdr.kyoto-u.ac.jp/ssc/consulting_ai/",
-          "publishedOn": "2026-11-19T13:44:45.000Z",
-          "wordCount": 633,
-          "title": "AIに悩みを相談する際に気をつけて欲しいこと｜SSC",
-          "imageUrl": "https://www.assdr.kyoto-u.ac.jp/ssc/wp-content/themes/ssc/images/og_image.png"
-        },
-        {
-          "id": "https://agenship.ai/",
-          "author": null,
-          "description": "Agenshipは、仕様の策定から実装・テスト・ Pull Requestの作成を、AIエージェントがクラウド上で 進めるSoftware Factoryです。 あなたの組織のAI活用は、今どの段階ですか？あなたの組織のAI活用は、 今どの段階ですか？コーディングエージェントによって、個人のソフトウェア開発は速くなりました。 組織の生産性を上...",
-          "link": "https://agenship.ai/",
-          "publishedOn": "2026-11-19T12:07:58.000Z",
-          "wordCount": 1953,
-          "title": "Agenship — Software FactoryであなたのチームにAIの開発ラインを",
-          "imageUrl": "https://agenship.ai/og.png"
-        },
-        {
-          "id": "https://k-tai.watch.impress.co.jp/docs/column/value/2157646.html",
-          "author": null,
-          "description": "かつては“国民的スマホ”とも称され、大ヒットを記録したシャープの「AQUOS sense」シリーズの最新モデルが登場します。11世代目となった新モデルの名称は「AQUOS sense11」。シャープ自身がオープンマーケットモデル（SIMフリーモデル）を販売するほか、ドコモ、au、ソフトバンク、楽天モバイルといった大手キャリア、さらにはMVNOも取り扱いを表明しています。",
-          "link": "https://k-tai.watch.impress.co.jp/docs/column/value/2157646.html",
-          "publishedOn": "2026-11-19T11:57:46.000Z",
-          "wordCount": 5000,
-          "title": "[石野純也の「スマホとお金」] 最小構成9万4600円の「AQUOS sense11」、メモリー増量や薄型化でミッドハイを狙うシャープの戦略",
-          "imageUrl": "https://k-tai.watch.impress.co.jp/img/ktw/list/2157/646/1.jpg"
-        },
-        {
-          "id": "https://www.itmedia.co.jp/news/article/2611/19/2000003344/",
-          "author": null,
-          "description": "「焼肉きんぐ」「ゆず庵」「丸源ラーメン」などを運営する物語コーポレーション（愛知県豊橋市）が、グループの公式アプリ計11本すべてで、会員の氏名と電話番号の項目を廃止していたことが、ITmedia NEWSの取材で分かった。利用者の予約や来店時の手続きは、これまでと変わらないという。",
-          "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003344/",
-          "publishedOn": "2026-11-19T11:45:02.000Z",
-          "wordCount": 1327,
-          "title": "「焼肉きんぐ」「ゆず庵」など11アプリ、会員の氏名・電話番号の項目を廃止　予定を前倒し",
-          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2611/19/2000003344/10012596/2048"
-        },
-        {
-          "id": "https://joho-todai.com/impossible-os-new-operating-system-linux-windows/",
-          "author": null,
-          "description": "南アフリカの開発者がCとアセンブリでOSをゼロから書いている。UEFIブートローダーからSMPカーネル、コンポジットデスクトップまで。Win32がネイティブAPI。初回リリース目標は2028年8月8日。 Impossible OS LinuxでもWindowsでもないWindowsの対抗馬を名乗るOSは珍しくない。ReactOSはWindows NTのバイナリ互換を目指し...",
-          "link": "https://joho-todai.com/impossible-os-new-operating-system-linux-windows/",
-          "publishedOn": "2026-11-19T11:29:27.000Z",
-          "wordCount": null,
-          "title": "Impossible OS、LinuxでもWindows派生でもない新OSを一人で構築。143万行でプリアルファに到達",
-          "imageUrl": null
-        },
-        {
-          "id": "https://ascii.jp/elem/000/004/452/4452982/",
-          "author": null,
-          "description": "Anthropicの研究者Tao Lin氏が、人間の雇用の将来について厳しい見通しを示した。非営利団体Palisade Researchが11月16日に公開したインタビューで「地球上のほぼすべての人間が、永久に雇用されなくなる可能性が非常に高い」と発言し、注目を集めている。 Tao Lin氏はインタビューのなかで、人間の最も優れた専門家にほ...",
-          "link": "https://ascii.jp/elem/000/004/452/4452982/",
-          "publishedOn": "2026-11-19T09:44:51.000Z",
-          "wordCount": 1154,
-          "title": "「ほぼ全人類が永久に失業する」Anthropic研究者がAIの未来を予測",
-          "imageUrl": "https://ascii.jp/img/2026/11/19/4554121/xl/7d1f92347929bf4e.jpg?20200122"
-        },
-        {
-          "id": "https://forest.watch.impress.co.jp/docs/news/2157865.html",
-          "author": null,
-          "description": "米Mozillaは11月10日（現地時間）、ブラウザーフィンガープリンティングに関する大規模な研究の成果を公式ブログ「Mozilla Security Blog」で明らかにした。約2,500万人の「Firefox」ユーザーから集めた計測データを分析し、ユーザーの識別に利用されている情報を特定。その知見をもとに、「Firefox」のフィンガープリンティング対策を強化したという。",
-          "link": "https://forest.watch.impress.co.jp/docs/news/2157865.html",
-          "publishedOn": "2026-11-19T09:37:47.000Z",
-          "wordCount": 5098,
-          "title": "約2,500万人のデータで「Firefox」の“指紋”対策を強化 ～Mozillaが研究成果を発表／一意に識別されるユーザーの割合を75％から46％に削減",
-          "imageUrl": "https://forest.watch.impress.co.jp/img/wf/list/2157/865/firefox.jpg"
-        },
-        {
-          "id": "https://atmarkit.itmedia.co.jp/ait/articles/2611/19/news008.html",
-          "author": null,
-          "description": "連載目次 AIに「先月の売上を集計して」と頼み、返ってきたSQL文を実行したとする。エラーなく動いたが、集計結果には、社内ルールでは売上に含めないキャンセル済みの注文まで入っていた。このように、SQL文が正常に動いても、業務上正しい結果が得られるとは限らない。そのため、AIにはデータ構造に加え、業務用語の意...",
-          "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/19/news008.html",
-          "publishedOn": "2026-11-19T09:36:30.000Z",
-          "wordCount": 6340,
-          "title": "「オントロジー」とは結局何なのか　Palantir、Databricks、Snowflake、NVIDIAで中身が違う理由",
-          "imageUrl": "https://image.itmedia.co.jp/ait/articles/2611/19/cover_news008.jpg"
-        },
-        {
-          "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
-          "author": null,
-          "description": "Back Innovation & AI See all in Innovation & AI Models & Research Google DeepMind Google Research Google Labs Gemini models Quantum computing See all Products Developer tools Gemini app Gemini Notebook See all Infrastructure & cloud Global network Google Cloud See all Technology Safety & Security...",
-          "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
-          "publishedOn": "2026-11-19T08:23:07.000Z",
-          "wordCount": 4976,
-          "title": "Genie 4 is now available",
-          "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_ProjectGenie_Thumbnail_v02.width-1300.png"
-        },
-        {
-          "id": "https://verialabs.com/ruby2shell/",
-          "author": null,
-          "description": "ruby2ßhell A one-byte heap overflow to remote code execution in Ruby's string case conversion. Reachable without authentication in the default configuration of common Ruby web frameworks and self-hosted software.",
-          "link": "https://verialabs.com/ruby2shell/",
-          "publishedOn": "2026-11-19T07:31:46.000Z",
-          "wordCount": 1567,
-          "title": "Ruby2Shell (GHSA-34m4-m9fh-gqp5)",
-          "imageUrl": "https://verialabs.com/og/ruby2shell.png"
-        },
-        {
-          "id": "https://zenn.dev/praha/articles/08568310684aa3",
-          "author": null,
-          "description": "個人開発のアプリではUIデザインを自分で決めることになります。HIGのようなガイドラインに従ったり、AIエージェントのデザインスキルを活用したりすることで、使う人を困らせない、正しいデザインに近づけることができます。 しかし、ガイドライン同士はぶつかることがあります。たとえば、次の2つはどちらも正しいガイ...",
-          "link": "https://zenn.dev/praha/articles/08568310684aa3",
-          "publishedOn": "2026-11-19T06:50:26.000Z",
-          "wordCount": 510,
-          "title": "正しいUIデザインと、意図のあるUIデザイン",
-          "imageUrl": "https://res.cloudinary.com/zenn/image/upload/s--I-KZKRJK--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E6%25AD%25A3%25E3%2581%2597%25E3%2581%2584UI%25E3%2583%2587%25E3%2582%25B6%25E3%2582%25A4%25E3%2583%25B3%25E3%2581%25A8%25E3%2580%2581%25E6%2584%258F%25E5%259B%25B3%25E3%2581%25AE%25E3%2581%2582%25E3%2582%258BUI%25E3%2583%2587%25E3%2582%25B6%25E3%2582%25A4%25E3%2583%25B3%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E3%2582%25B2%25E3%2583%25B3%25E3%2583%2588%25E3%2582%25AF%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzdiZDIyMmFjMTkuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:PrAha%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyLzcxMGE2M2YwYmQuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE"
-        },
-        {
-          "id": "https://japan.cnet.com/article/35255144/",
-          "author": null,
-          "description": "NTTドコモは11月19日、dアカウントで顔と本人確認書類を撮影して申請する「写真撮影で本人確認」を、2027年2月末に終了する予定だと発表した。終了後に新たに本人確認をする人は「かんたん本人確認」で手続きする。すでに本人確認を済ませた人は、改めて手続きする必要はない。",
-          "link": "https://japan.cnet.com/article/35255144/",
-          "publishedOn": "2026-11-19T06:02:28.000Z",
-          "wordCount": 3221,
-          "title": "ドコモ「dアカウント」、免許証などを撮影する本人確認終了　27年2月末に",
-          "imageUrl": "https://japan.cnet.com/storage/2026/11/19/dd31aff5fa5c6164e2b84e3f0f4fb278/doco.jpg"
-        },
-        {
-          "id": "https://www.itmedia.co.jp/news/article/2611/19/2000003325/",
-          "author": null,
-          "description": "NGINXは、世界で最も広く使われているオープンソースのWebサーバソフト。HTTPSの通信を処理し、トラフィックをアプリケーションやAPIに振り分けるフロントドアとして、Webシステムの入り口に置かれることが多い。 脆弱性はHTTP/2を有効にしたサーバが対象で、バージョンや構成によって影響を受ける。悪用されると、攻撃...",
-          "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003325/",
-          "publishedOn": "2026-11-19T03:41:53.000Z",
-          "wordCount": 1333,
-          "title": "Webサーバソフト「NGINX」にリモートコード実行の「緊急」脆弱性、日本政府も更新呼び掛け",
-          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2611/19/2000003325/10012543/2048"
-        },
-        {
-          "id": "https://gigazine.net/news/20261119-nuclear-blast-cripple-satellite/",
-          "author": null,
-          "description": "通信や気象観測、安全保障などに利用されている人工衛星のうち、1万3000基以上が地球の低軌道を周回しています。ウィスコンシン大学マディソン校やプリンストン大学の研究チームが、宇宙空間で核爆発が発生すると低軌道を周回する人工衛星のほぼすべてが機能停止に陥る可能性を示す論文を未査読論文リポジトリのarXivで...",
-          "link": "https://gigazine.net/news/20261119-nuclear-blast-cripple-satellite/",
-          "publishedOn": "2026-11-19T03:33:10.000Z",
-          "wordCount": 4251,
-          "title": "宇宙空間でのたった1回の核爆発で低軌道を周回する人工衛星のほぼすべてが機能停止に陥る可能性",
-          "imageUrl": "https://i.gzn.jp/img/2026/11/19/nuclear-blast-cripple-satellite/00_m.png"
-        },
-        {
-          "id": "https://gigazine.net/news/20261119-meta-insgtagram-project-gryffindor/",
-          "author": null,
-          "description": "Instagramに「学校バッジ」を導入し、同じ学校に通う子どもたちのつながりを可視化して定着率を高める戦略「プロジェクト・グリフィンドール」をMetaが実施していたことが明らかになりました。Instagramが子どもを取り込んで食い物にしていると訴える裁判の手続きでこの事実が分かったため、Metaへの追及はさらに強まる...",
-          "link": "https://gigazine.net/news/20261119-meta-insgtagram-project-gryffindor/",
-          "publishedOn": "2026-11-19T02:43:02.000Z",
-          "wordCount": 4232,
-          "title": "Metaは10代のInstagramの利用を促進する「プロジェクト・グリフィンドール」を実施していた",
-          "imageUrl": "https://i.gzn.jp/img/2026/11/19/meta-insgtagram-project-gryffindor/00.jpg"
-        },
-        {
-          "id": "https://hatena.zoom.us/webinar/register/2217624929911/WN_UyuXGu7hRfSejKa5G_lUGg",
-          "author": null,
-          "description": "「“WordPressに重大な脆弱性”というニュースを見て、うちのサイトは大丈夫かと不安になった」「情シスからWordPressの見直しを求められているが、何から手をつければいいかわからない」「お知らせを1件直すだけなのに、制作会社に依頼して1週間待った」——WordPressのサイトを運用していて、そんな経験はありませんか？ ...",
-          "link": "https://hatena.zoom.us/webinar/register/2217624929911/WN_UyuXGu7hRfSejKa5G_lUGg",
-          "publishedOn": "2026-11-19T02:00:08.000Z",
-          "wordCount": 2025,
-          "title": "Welcome! You are invited to join a webinar: 【26/11/26開催】「脱WordPress」に取り組みたい方へ。セキュリティ懸念・運用負担を解消するSaaS型CMS移行. After registering, you will receive a confirmation email about joining the webinar.",
-          "imageUrl": "https://hatena.zoom.us/w_p/99574997874/6c68f4a7-b481-4d26-80a7-18de967c2bfd.png"
-        },
-        {
-          "id": "https://levtech.jp/media/detail_975/",
-          "author": null,
-          "description": "中国のAIスタートアップMoonshot AIが2026年7月に公開したMoEモデル「Kimi K3」は、2.78兆パラメーターを持つ、オープンウェイトの最大級のモデルとして話題を集めています。 レバテックLABの主催で、Sakana AIで研究を率いる秋葉拓哉さんとモデレーターとして岩瀬義昌さんを招き、モデルアーキテクチャの核心に迫るセッ...",
-          "link": "https://levtech.jp/media/detail_975/",
-          "publishedOn": "2026-11-19T01:38:45.000Z",
-          "wordCount": 33785,
-          "title": "中国AIは、どのように賢くなったのか。MoE、リニアアテンション、強化学習……Kimi K3の中身を紐解く - レバテックLAB",
-          "imageUrl": "https://cdn.image.st-hatena.com/image/scale/a1ff96a4de4b56d8bdac537839216b3f5ddd5c88/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fl%2Flevtech_lab%2F20261117%2F20261117184552.jpg"
-        },
-        {
-          "id": "https://coliss.com/articles/build-websites/operation/work/chrome-158-adds-6-new-css-feature.html",
-          "author": null,
-          "description": "昨日アップデートされたChrome 158に追加された、CSSとUIに関する新しい機能を紹介します。 今回のアップデートで注目は、新しいユニバーサルセレクタ「::highlight(*)」、Webアプリのインストールを要求できるinstall要素、開いているタブを別のデバイスに送信できる新機能など、Web制作者は要チェックです！ Chrome 15...",
-          "link": "https://coliss.com/articles/build-websites/operation/work/chrome-158-adds-6-new-css-feature.html",
-          "publishedOn": "2026-11-19T01:05:58.000Z",
-          "wordCount": 885,
-          "title": "Web制作者は要チェック！ 新しいユニバーサルセレクタ、アプリのインストールを要求できるinstall要素など、Chrome 158で追加された6つのCSSとUIの新機能",
-          "imageUrl": "https://coliss.com/wp-content/uploads-202604/2026111801@2x.png"
-        },
-        {
-          "id": "https://news.yahoo.co.jp/articles/deaea4a9c3dbb37f9fbd82117f97e21be9ebca5f",
-          "author": null,
-          "description": "アンソロピックのロゴ=2026年10月26日、ロイター（朝日新聞）　米国の人工知能（AI）大手アンソロピックは18日、ナスダック市場で19日に予定されるIPO（新規株式公開）の公開価格を発表した。1株あたり83ドル（約1万3千円）で売り出す。企業の評価額は1.5兆ドル（約240兆円）に上る。 【グラフ】AIブームは終わるのか　...",
-          "link": "https://news.yahoo.co.jp/articles/deaea4a9c3dbb37f9fbd82117f97e21be9ebca5f",
-          "publishedOn": "2026-11-19T01:04:22.000Z",
-          "wordCount": 1660,
-          "title": "アンソロピックIPO、公開価格は83ドル　評価額240兆円企業に（朝日新聞） - Yahoo!ニュース",
-          "imageUrl": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261119-00000016-asahi-000-4-view.jpg?exp=10800"
-        },
-        {
-          "id": "https://www.itmedia.co.jp/news/article/2611/19/2000003316/",
-          "author": null,
-          "description": "流出した可能性があるのは、10月21日午後9時から11月18日午前11時までの間に決済画面で入力された顧客のクレジットカード番号（全桁）、カード名義人、有効期限、セキュリティコード。 改ざんは11月18日に判明。ただちにサイトを停止した。その他のプログラムやサーバ内の情報に影響が及んでいないかも含めて、詳細な調...",
-          "link": "https://www.itmedia.co.jp/news/article/2611/19/2000003316/",
-          "publishedOn": "2026-11-19T00:18:40.000Z",
-          "wordCount": 1319,
-          "title": "六花亭、カード番号全桁＋セキュリティコード約8000件流出か　決済画面のプログラム改ざん",
-          "imageUrl": "https://www.itmedia.co.jp/news/article/ogp/2611/19/2000003316/10012510/2048"
-        },
-        {
-          "id": "https://www.watch.impress.co.jp/docs/topic/2155622.html",
-          "author": null,
-          "description": "2026年10月末から、ChatGPTでは契約プランに応じて毎月「APIクレジット」が付与されるようになりました。個人向けのPro 100ドルプランで毎月100ドル分、同200ドルプランで200ドル分、同500ドルプランで500ドル分がもらえる、といった具合です。ビジネスプランでは20ドル分から、となっています。",
-          "link": "https://www.watch.impress.co.jp/docs/topic/2155622.html",
-          "publishedOn": "2026-11-18T23:56:17.000Z",
-          "wordCount": 4267,
-          "title": "ChatGPTで毎月もらえる100ドル分以上のAPIクレジットを使い切ろう!",
-          "imageUrl": "https://www.watch.impress.co.jp/img/ipw/list/2155/622/h001.jpg"
-        },
-        {
-          "id": "https://togetter.com/li/2772266",
-          "author": null,
-          "description": "Instagramを一から構築してるんだけど、完全に端末を切り離して一切情報入れてないのに妻のアカウントに自分のアカウントが出てきて早速バレた「Wi-Fiも繋いでないんやぞ」",
-          "link": "https://togetter.com/li/2772266",
-          "publishedOn": "2026-11-18T23:53:56.000Z",
-          "wordCount": 687,
-          "title": "Instagramを一から構築してるんだけど、完全に端末を切り離して一切情報入れてないのに妻のアカウントに自分のアカウントが出てきて早速バレた「Wi-Fiも繋いでないんやぞ」",
-          "imageUrl": "https://s.tgstc.com/ogp3/30d9e6efed45053764d5ea3b0060058d-1200x630.jpeg"
-        },
-        {
-          "id": "https://news.mynavi.jp/techplus/article/20261119-5354744/",
-          "author": null,
-          "description": "2026年11月23日00:00まで無料で全文をお読みいただけます。それ以降は会員登録が必要となります。※すでに会員の方はログインをお願いします この半導体ニュースのまとめ ・EdgeTech+ 2026で3日間限定の「チップミュージアム mini☆」が開設 ・Googleから寄贈された4基の「TPU v3」を搭載する実物ボードを展示 ・Intel 400...",
-          "link": "https://news.mynavi.jp/techplus/article/20261119-5354744/",
-          "publishedOn": "2026-11-18T23:53:13.000Z",
-          "wordCount": 2211,
-          "title": "Google「TPU v3」の実物ボードを展示、時代を彩った半導体チップが一堂に集結　EdgeTech+ 2026",
-          "imageUrl": "https://news.mynavi.jp/techplus/article/20261119-5354744/ogp_images/ogp.jpg"
-        },
-        {
-          "id": "https://forest.watch.impress.co.jp/docs/news/2157690.html",
-          "author": null,
-          "description": "スクリプト言語「PHP」のセキュリティチームは11月18日（協定世界時）、セキュリティリリースを行うと事前告知した。リリースは11月19日14時から14時30分（協定世界時、日本時間では同日23時から23時30分）の間に予定されている。",
-          "link": "https://forest.watch.impress.co.jp/docs/news/2157690.html",
-          "publishedOn": "2026-11-18T23:15:44.000Z",
-          "wordCount": 5046,
-          "title": "「PHP」に再び“致命的”な脆弱性、日本時間19日夜にセキュリティリリースへ／サポート中の全バージョンが対象",
-          "imageUrl": "https://forest.watch.impress.co.jp/img/wf/list/2157/690/php.jpg"
-        },
-        {
-          "id": "https://aikido-community.jp/blog/php-security-release-19-november-2026-cve-2026-115560",
-          "author": null,
-          "description": "PHPが2026年11月19日に緊急セキュリティリリースを予定――CVE-2026-115560を含む重大な脆弱性に対応PHP schedules a critical security release for 19 November, including CVE-2026-115560 この記事のポイント【なぜ重要か】 PHPセキュリティチームは2026年11月19日 14:00〜14:30 UTC に、サポート中の全バージョン向け...",
-          "link": "https://aikido-community.jp/blog/php-security-release-19-november-2026-cve-2026-115560",
-          "publishedOn": "2026-11-18T22:49:55.000Z",
-          "wordCount": 854,
-          "title": "PHPが2026年11月19日に緊急セキュリティリリースを予定――CVE-2026-115560を含む重大な脆弱性に対応",
-          "imageUrl": "https://cdn.prod.website-files.com/642adcaf364024654c71df23/6afdfd0c5464a3774de77705_PHP_nov19-OG.jpg"
-        },
-        {
-          "id": "https://piyolog.hatenadiary.jp/entry/2026/11/19/065715",
-          "author": null,
-          "description": "2026年11月19日、国家サイバー統括室はWebサーバーnginxにリモートから未認証で任意のコード実行等が可能となる脆弱性が公表されたとして、対象環境の運用管理者に速やかなアップデートの適用等を求める注意喚起を行いました。ここでは関連する情報をまとめます。 どんな脆弱性が確認されたの? nginx.orgとF5は11月18日...",
-          "link": "https://piyolog.hatenadiary.jp/entry/2026/11/19/065715",
-          "publishedOn": "2026-11-18T22:35:08.000Z",
-          "wordCount": 1121,
-          "title": "NGINXの脆弱性 CVE-2026-123633、CVE-2026-123007についてまとめてみた - piyolog",
-          "imageUrl": "https://ogimage.blog.st-hatena.com/10257846132616586766/14729835035340644899/1795039035"
-        },
-        {
-          "id": "https://japan.cnet.com/article/35255099/",
-          "author": null,
-          "description": "ニトリは11月18日、横向きに寝たときに枕に押されにくいよう、耳からの出っ張りを抑えた睡眠用ワイヤレスイヤホン「ESL-11」の全国販売を始めたと発表した。価格は税込み2990円。11月中旬から全国のニトリ店舗とニトリネットで取り扱っている。",
-          "link": "https://japan.cnet.com/article/35255099/",
-          "publishedOn": "2026-11-18T22:20:32.000Z",
-          "wordCount": 3222,
-          "title": "ニトリ、2990円のノイキャン睡眠イヤホン--「横向きに寝ても耳が痛くなりにくい」",
-          "imageUrl": "https://japan.cnet.com/storage/2026/11/18/c2f231fe3b6df78cfb482824c1db422d/large.jpg"
-        },
-        {
-          "id": "https://pc.watch.impress.co.jp/docs/topic/feature/2157654.html",
-          "author": null,
-          "description": "筆者は今年(2026年)の6月以来、「Claude Code」を使いまくっている。やっている作業の大半は、ほしいソフトウェアの開発だ。この世には「俺がほしいと思っているソフトがある。そして理論上はできるはずだ。しかし誰もそのソフトを作らない。そして作りたくてもその時間がない」ものが多すぎる。",
-          "link": "https://pc.watch.impress.co.jp/docs/topic/feature/2157654.html",
-          "publishedOn": "2026-11-18T21:50:43.000Z",
-          "wordCount": 5960,
-          "title": "【特集】 Museに「僕と“家の鍵”を交換してザウルス開発者になってよ」と頼んでみた",
-          "imageUrl": "https://pc.watch.impress.co.jp/img/pcw/list/2157/654/1.jpg"
-        },
-        {
-          "id": "https://dev.classmethod.jp/articles/nginx-http2-rce-aws-mitigation/",
-          "author": null,
-          "description": "NGINX の HTTP/2 の脆弱性 CVE-2026-123007・CVE-2026-123633 の仕組みと AWS 構成ごとの影響を整理し、修正版を使えない環境の緩和策として、http2 off で curl --http2 の接続が HTTP/1.1 になることを Docker で確認しました。 はじめに 2026-11-18 に nginx 1.31.9 と 1.30.7 が公開され、HTTP/2 の脆弱性 CVE-2026-...",
-          "link": "https://dev.classmethod.jp/articles/nginx-http2-rce-aws-mitigation/",
-          "publishedOn": "2026-11-18T21:41:35.000Z",
-          "wordCount": 11735,
-          "title": "nginx2root の HTTP/2 脆弱性2件を AWS 構成ごとに整理してみた | DevelopersIO",
-          "imageUrl": "https://devio2024-media.developers.io/image/upload/f_auto,q_auto/c_limit,w_1200/v1795028533/eyecatch/mrrwfu2mfmooahfcezkm.webp"
-        },
-        {
-          "id": "https://note.com/y_hirano/n/nc986ab18b90e",
-          "author": null,
-          "description": "2026年10月末で仕事が減ってしまったうえに、11月から実質的無職をしています。 この数ヶ月で案件獲得の難易度がかなり高くなってしまっており、そんな中で積極的に案件を取りにいく気分でもないので、しばらくは実質的無職になりそうです。 筆者について社会人になって以来ソフトウェアエンジニアをずっとやってきまし...",
-          "link": "https://note.com/y_hirano/n/nc986ab18b90e",
-          "publishedOn": "2026-11-18T19:58:08.000Z",
-          "wordCount": 763,
-          "title": "実質的無職になった｜Y.Hirano",
-          "imageUrl": "https://assets.st-note.com/production/uploads/images/337657896/rectangle_large_type_2_b72fcb88641ec7549f94aedf0148b676.jpeg?fit=bounds&quality=85&width=1280"
-        },
-        {
-          "id": "https://gigazine.net/news/20261119-cloudflare-tunnel-local-ai/",
-          "author": null,
-          "description": "前回の記事ではGPUを搭載したWindows PCに「Ollama」と「Open WebUI」をインストールし、ブラウザからローカルAIを使える環境を構築しました。今回はこのローカルAIをほかのPCからも利用できるようにしていきます。 離れた場所にあるPC同士を接続する方法として前回の記事ではVPNを使用する予定にしていましたが、ユーザ...",
-          "link": "https://gigazine.net/news/20261119-cloudflare-tunnel-local-ai/",
-          "publishedOn": "2026-11-18T16:38:39.000Z",
-          "wordCount": 4464,
-          "title": "メインPCのローカルAIをVPN・ポート開放なしで外出先のHermes Agentから使えるように「Cloudflare Tunnel＋Access」を設定してみた",
-          "imageUrl": "https://i.gzn.jp/img/2026/11/19/cloudflare-tunnel-local-ai/00.jpg"
-        },
-        {
-          "id": "https://blogs.itmedia.co.jp/agile/2026/11/nginx_http2_rce_cve_2026_123007_nginx2shell_20261119.html",
-          "author": null,
-          "description": "【超速報】NGINX、お前もか。HTTP/2に認証不要のRCE脆弱性「NGINX2Shell」（CVE-2026-123007／123633）パッチは公開済み。PHP2Shellほどではないが更新を。Apache好きの私は高みの見物......のはずだった 【追記】11月19日1時半ごろ：今度は「nginx2root」。HTTP/2を止めても塞げない穴が3件 NGINX2Shellの次は、nginx2r...",
-          "link": "https://blogs.itmedia.co.jp/agile/2026/11/nginx_http2_rce_cve_2026_123007_nginx2shell_20261119.html",
-          "publishedOn": "2026-11-18T16:24:20.000Z",
-          "wordCount": 779,
-          "title": "【超速報】NGINX、お前もか。HTTP/2に認証不要のRCE脆弱性「NGINX2Shell」（CVE-2026-123007／123633）パッチは公開済み。PHP2Shellほどではないが更新を。Apache好きの私は高みの見物......のはずだった：秋山大志のそれとりあえず作ってみようか。：オルタナティブ・ブログ",
-          "imageUrl": "https://blogs.itmedia.co.jp/mt-static/support/assets_c/userpics/userpic-220-100x100.png"
         }
       ]
     }
